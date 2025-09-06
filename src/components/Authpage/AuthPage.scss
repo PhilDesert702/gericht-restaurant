@@ -1,0 +1,148 @@
+/* AuthPage.scss Layout */
+.auth-modal {
+    position: fixed;
+    z-index: 1001; /* Ensures it’s above other sections */
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0, 0.9); /* Dark semi-transparent background */
+    padding: 20px;
+    border-radius: 10px;
+    color: white;
+    z-index: 1000;
+    width: 300px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  }
+  
+button span[role="img"],
+.login-icon {
+  font-size: 20px;
+  position: relative;
+  top: -2px; // push emoji upward
+  margin-right: 4px;
+}
+
+  .toggle-auth {
+    font-size: 20px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+
+
+
+  .auth-modal h2 {
+    text-align: center;
+    margin-bottom: 15px;
+  }
+  
+  .auth-modal input {
+    width: 100%;
+    padding: 8px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+  }
+  
+  .auth-modal button {
+    font-size: 16px;
+    width: 100%;
+    padding: 10px;
+    background:#7c0808;  /* Matching Navbar color */
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+  
+  .auth-modal button:hover {
+    background: #ff6347; /* Darker coral */
+  }
+  
+  .auth-backdrop {
+    position: fixed;
+    z-index: 1000; /* Slightly lower than modal */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); /* Semi-transparent overlay */
+    z-index: 999;
+  }
+  
+  .back-home-btn {
+    background-color: #333; /* Dark gray */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin-top: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .back-home-btn:hover {
+    background-color: #222; /* Even darker gray */
+  }
+  
+  .auth-modal .back-home-btn {
+    background-color: #7c0808 !important; /* Dark gray */
+    color: white;
+    border: none;
+    padding: 8.5px 20px;
+    margin-top: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .auth-modal .back-home-btn:hover {
+    background-color: #ff6347 !important; /* Even darker gray */
+  }
+
+  body.no-scroll {
+    overflow: hidden;
+  }
+  
+.toggle-auth-wrapper {
+  background-color:rgb(41, 18, 219); /* black background */
+  color: white;
+  padding: 4px 20px; /* matches Back to Home button */
+   cursor: pointer;
+  border-radius: 5px;
+  font-size: 17px;
+  margin-top: 10px;
+  text-align: center;
+  display: inline-block;
+  transition: background-color 0.3s ease;
+}
+
+.toggle-auth-wrapper:hover {
+  text-decoration: underline;
+  background-color:rgb(71, 120, 255) !important; /* Even darker gray */
+}
+
+
+.toggle-text {
+  margin-right: 5px;
+}
+
+.toggle-action {
+  font-weight: bold;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.toggle-action.register {
+  color: rgb(255, 253, 253);
+}
+
+.toggle-action.login {
+  color: green;
+}
+
+.toggle-action:hover {
+  text-decoration: underline;
+  background-color: #ff6347 !important; /* Even darker gray */
+}

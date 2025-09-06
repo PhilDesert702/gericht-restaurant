@@ -1,0 +1,264 @@
+/* Import variables */
+@import './variables';
+
+/* Import fonts */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Upright:wght@300;400;500;600;700&family=Open+Sans:wght@300;400;500;600;700&display=swap');
+
+/* CSS variables */
+:root {
+  --font-base: 'Cormorant Upright', serif;
+  --font-alt: 'Open Sans', sans-serif;
+  --color-black: #000000;
+  --color-golden: #DCCA87;
+  --color-gray: #545454;
+  --color-crimson: #F5EFDB;
+  --color-grey: #AAAAAA;
+  --color-white: #FFFFFF;
+}
+
+/* Base styles */
+/* NOTE: That code was responsible for the non-motion navbar; resolution has been solved by applying min-height:100vh; */
+html, body, #root {
+  font-family: var(--font-base);
+  background-color: var(--color-black); /* Default background for desktop */
+  color: var(--color-white);
+  min-height: 100vh;
+  height: auto;
+  margin: 0;
+}
+
+/* Prevent content overflow horizontally */
+body {
+  overflow-x: hidden;
+}
+
+/* Fix for mobile content alignment and centering */
+@media screen and (min-width: 320px) and (max-width: 480px) {
+  .app__wrapper1 {
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    margin: 0 auto !important;
+    position: relative !important;
+    transform: none !important;
+    left: auto !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .app__wrapper1_img1 {
+    width: 100% !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    z-index: 1 !important;
+  }
+
+  .styled-image {
+    display: block !important;
+    margin: 0 auto !important;
+    max-width: 90% !important;
+    height: auto !important;
+    position: relative !important;
+    top: 0 !important;
+    left: auto !important;
+    transform: none !important;
+  }
+
+  /* Mobile section border separators */
+  /*
+  .section {
+    border-top: 1px solid var(--color-golden);
+    border-bottom: 1px solid var(--color-golden);
+  }
+  */
+}
+
+/* Mobile-specific media queries with min-width and max-width ranges */
+@media screen and (min-width: 200px) and (max-width: 1024px) {
+  .app__wrapper1 {
+    flex-direction: column; /* Stack items vertically */
+    align-items: center;
+    position: relative;
+  }
+
+  .app__wrapper1_img1 {
+    order: 1; /* Image appears first */
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 2rem;
+  }
+
+  .app__wrapper1_info1 {
+    order: 2; /* Text appears second */
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    padding: 1rem;
+    margin-top: 0;
+  }
+
+  .styled-image {
+    width: 200px;
+    max-width: 80%;
+    border-radius: 1rem;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+    margin-top: 0; /* no negative margins */
+  }
+}
+
+/* iPhone 5 & smaller devices */
+@media (max-width: 320px) {
+  body {
+    /* background-color: rgb(220, 20, 60); */
+    border: 5px solid crimson;
+  }
+
+  /*
+  .app__header1 {
+    background-color: rgb(220, 20, 60);
+  }
+  */
+}
+
+/* Devices between 321px and 359px, including Galaxy S8, BlackBerry Z10, iPhone SE */
+@media (min-width: 321px) and (max-width: 359px) {
+  body {
+    /* background-color: rgb(25, 33, 196);  iPhone SE color */
+    border: 5px solid blue;
+  }
+
+  /*
+  .app__header1 {
+    background-color: rgb(25, 33, 196);
+  }
+  */
+}
+
+/* Galaxy Z Fold 5 - 344 x 882 */
+@media screen and (min-width: 21.25em) and (max-width: 21.75em) and (min-height: 55em) and (max-height: 55.625em) {
+  body {
+    /* background-color: rgb(8, 250, 234) !important; */
+    border: 0.3125rem solid rgb(8, 250, 234) !important;
+  }
+  /*
+  .app__header1 {
+    background-color: solid rgb(8, 250, 234) !important;
+  }
+  */
+  .app__wrapper1_info1.app__wrapper1_text {
+    margin-top: -12rem !important; /* Adjust as needed based on design */
+  }
+}
+
+/* iPhone XS (375px) Portrait - SAFARI at 100% Zoom */
+@media (min-width: 375px) and (max-width: 379px) {
+  body {
+    background-color: #dcca87;
+    /* border: 10px solid #dcca87; */
+  }
+}
+
+/* iPhone 12 (390px) & Samsung Galaxy A51/71 */
+@media (min-width: 390px) and (max-width: 844px) {
+  body {
+    /* background-color: solid yellow; On the web this is yellow color represented by the iPhone SE */
+    border: 6px solid yellow;
+  }
+
+  /*
+  .app__header1 {
+    background-color: rgb(255, 242, 0);
+  }
+  */
+}
+
+/* iPhone XS Max & XR (414px) */
+@media (min-width: 412px) and (max-width: 429px) {
+  .app__header1 {
+    border: 6px orange;
+  }
+}
+
+/* iPhone 14 Pro Max (430px) */
+@media (min-width: 430px) and (max-width: 767px) {
+  body {
+    /* background-color: rgb(0, 255, 42); */
+    border: 6px solid green;
+  }
+
+  /*
+  .app__header1 {
+    background-color: rgb(0, 255, 42);
+  }
+  */
+}
+
+/* DESKTOP fallback (everything else) */
+@media (min-width: 768px) {
+  body {
+    background-color: var(--color-black);
+  }
+
+  .app__header1 {
+    background-color: var(--color-black);
+  }
+}
+
+/* Reset and base styles */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+}
+
+a {
+  color: unset;
+  text-decoration: none;
+}
+
+/* Slide animation */
+.slide-bottom {
+  -webkit-animation: slide-bottom 0.5s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+  animation: slide-bottom 0.5s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+}
+
+@-webkit-keyframes slide-bottom {
+  0% {
+    -webkit-transform: translateY(-25%);
+    transform: translateY(-25%);
+  }
+  100% {
+    -webkit-transform: translateY(0);
+    transform: translateY(0);
+  }
+}
+
+@keyframes slide-bottom {
+  0% {
+    -webkit-transform: translateY(-25%);
+    transform: translateY(-25%);
+  }
+  100% {
+    -webkit-transform: translateY(0);
+    transform: translateY(0);
+  }
+}
+
+/* Component Imports */
+@import '../../components/Footer/FooterOverlay';
+@import '../../components/Footer/Newsletter';
+@import '../../components/Authpage/Authpage';
+@import '../../components/MenuItem/MenuItem';
+@import '../../components/Navbar/Navbar';
+@import '../../container/AboutUs/AboutUs';
+@import '../../container/AnyList/AnyList';
+@import '../../container/FindUs/FindUs';
+@import '../../container/Footer/Footer';
+@import '../../container/Header/Header';
+@import '../../container/MenuVIP/SpecialMenu';
+@import '../../container/ServicesFee/ServicesFee';

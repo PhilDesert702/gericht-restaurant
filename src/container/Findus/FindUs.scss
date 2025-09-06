@@ -1,0 +1,655 @@
+/* Wrapper for FindUs Section */
+/* 💻 Header layout (min-width: 1025px)💻  */
+.app__findus {
+  margin-top: -4rem !important; /*This is the TOP WHITE⚪ LINE that separate each section*/
+  padding-top: 6rem !important; /*EXTEND or REDUCE space between the white line and the last elemEnt of the BELOW section*/
+  padding-bottom: -2rem !important; /*EXTEND or REDUCE space between the white line and the last elemEnt of the ABOVE section*/
+  margin-bottom: -5rem !important; /* It's the BOTTTOM WHITE⚪ LINE that separate each section. Override the bottom padding */
+  background: var(--color-black);
+  position: relative;
+  display: flex;
+  flex-direction: column; /* Stack text and images vertically */
+  align-items: center; /* Keep images centered */
+  justify-content: flex-start; /* Align content to the top */
+  height: 100vh;
+  overflow: visible; /* Temporarily set overflow to visible */
+
+        /* 🔥 Add these two lines for separation borders */
+  // border-top: 1px solid var(--color-golden);
+  // border-bottom: 0.1rem solid var(--color-golden);
+}
+
+.app__findus-title8 {
+  margin-top: -10px;
+  margin-left: -10rem;
+}
+
+/* Contact Section */
+.app__wrapper6 {
+  display: flex;
+  flex-direction: column; /* Stack text vertically */
+  justify-content: flex-start; /* Align content to the top */
+  align-items: flex-start; /* Align content to the left */
+  min-height: 30vh;
+  margin-top: -20rem !important; /* Move up / down all the FindUs section*/
+}
+
+/* Contact 'Title' */
+.app__wrapper6_info {
+  flex: 1;
+  width: 100%;
+  display: flex;
+  justify-content: flex-start; /* Align text to the left */
+  align-items: flex-start; /* Align items to the top */
+  flex-direction: column;
+  text-align: left; /* Align text to the left */
+  margin-top: -0.4rem; /* Adjust vertical positioning */
+}
+
+/* Spoon */
+.spoon10__img {
+  width: 75px;
+  margin-top: -3px;
+}
+
+/* DESERT=> DELIVERY Text */
+.headtext__cormorant3 {
+  font-family: var(--font-base);
+  color: white;
+  font-size: 26px;
+  line-height: 70px;
+  letter-spacing: 0.04em;
+  text-transform: capitalize;
+  margin-top: -4.4rem; /* Set the space between the title and the Spoon */
+  margin-bottom: 2.5rem!important; /* Add spacing below */
+  text-align: center;
+  width: 100%; /* Ensure full width for responsiveness */
+} 
+
+/* Visit Us Text */
+.headtext__cormorant6 {
+  font-family: var(--font-base);
+  color: var(--color-golden);
+  font-size: 60px;
+  line-height: 83.2px;
+  letter-spacing: 0.04em;
+  text-transform: capitalize;
+  margin-top: -8px;
+  margin-bottom: -30px;
+}
+
+/* Text Content */
+.app__wrapper6-content {
+  margin-top: 1rem;
+  // text-align: left; /* Force left alignment of children */
+}
+
+/* Opening Hours "Title" */ 
+.p__cormorant6 {
+  margin-top: 28px; /* setting */
+  margin-left: 0px; /* fully to the left */
+  margin-right: 120px; /* remove extra space on the circle*/
+  margin-bottom: 20px; /* setting */
+  padding: 0rem 1rem; /* Optional: tiny horizontal padding */
+  
+  font-family: var(--font-base);
+  color: var(--color-golden);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  font-feature-settings: "tnum" on, "lnum" on;
+  line-height: 29.9px;
+  font-size: 22px;
+  text-align: left;
+
+  border-radius: 20px;
+  box-shadow: 0px 0px 20px 4px #DCCA87 !important;
+}
+
+/* All Orders must be scheduled "Text" */
+body .p__opensans5 {
+  margin-left: 0rem;
+  font-family: var(--font-base);
+  color: var(--color-white);
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  line-height: 1.5 !important;
+  font-size: 21.1px;
+  text-align: left; /* Align text to the left */
+}
+
+/* "BECOME A CLIENT" Button */
+.custom__button_findus {
+  margin-top: 1.5rem;
+  background-color: #dcca87;  //var(--color-crimson)
+  color: var(--color-black);
+  font-family: var(--font-base);
+  font-weight: 900;
+   text-shadow: 0.3px 0.5px black;
+  letter-spacing: 0.04em;
+  line-height: 28px;
+  font-size: 18px;
+  padding: 0.5rem 1.5rem;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  display: block; /* Ensures the button is a block element */
+  margin-left: 0rem; /* Align button to the left */
+}
+/* 🏜️ Desert-themed gradient on hover */ 
+.custom__button_findus:hover {
+  background: var(--color-crimson); //linear-gradient(to right, #dcca87 0%, #dcca87 90%);
+  color: black;
+}
+
+/* Wrapper for the images */
+body .app__wrapper6_img1 {
+  position: relative;
+  display: flex;
+  justify-content: center; /* Keep images centered */
+  align-items: center;
+  width: 100%; /* Ensures the image container spans the full width */
+  padding-top: 1rem!important; /* Optional: add spacing to the top of the image */
+}
+
+/* 🗺️ MAP Night Image Styles */
+.gpsmap-img {
+  width: 404px; /* Adjust width size */
+  height: auto; /* Maintain aspect ratio */
+  margin-left: 20px;
+  /* margin: 0 auto; /* This centers the image horizontally */
+  margin-top: -730px;
+  border-radius: 20px; /* Ensures that each angle is rounded */
+  box-shadow: -20px -20px 20px 4px rgba(248, 178, 3, 0.31); /* Shadow effect */
+}
+
+/* DELIVERY AREAS - Desktop view only */
+@media screen and (min-width: 482px) {
+  .app__findus-links_delivery-areas {
+    position: absolute;
+    top: 12rem; /* ⬅️ Adjust this to place it ABOVE the GPS pin */
+    right: 20rem; /* ⬅️ Push it to the right side of the page */
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* ⬅️ Horizontally center text lines inside */
+    justify-content: center; /* ⬅️ Vertically center the content */
+    text-align: center;
+    width: auto;
+    z-index: 2;
+  }
+
+  .app__findus-links_delivery-areas h1.app__findus-headtext {
+    text-align: right;
+    font-size: 1.5rem;
+    color: var(--color-golden);
+    margin-bottom: 0.8rem;
+  }
+
+  .app__findus-links_delivery-areas .p__opensans {
+    text-align: right !important;
+    display: block;
+    font-family: var(--font-base);
+    font-size: 1.12rem !important;
+    color: #AAAAAA;
+    margin: 0.3rem 0 !important;
+  }
+
+  /* General spacing for each Area word */
+  .app__findus-links_delivery-areas p {
+    line-height: 1.8; 
+    margin: 0.2rem 0;
+  }
+
+  .app__findus-links_delivery-areas p:not(:last-child) {
+    margin-bottom: 0.2rem;
+  }
+
+  .app__findus-links_delivery-areas p:nth-child(2) {
+    margin-top: 0.2rem;
+  }
+}
+
+@media screen and (min-width: 482px) {
+/* 📌 GPS SIGN Image */
+.app__wrapper7_img2 {
+  position: absolute;
+  margin-left: 1035px;
+  margin-top: 220px;
+}
+.app__wrapper7_img2 img {
+  width: 80px; /* Set the size here */
+  height: auto; /* Maintain aspect ratio */
+}
+
+.app__wrapper8_img3 {
+ position: absolute;
+}
+
+/* 🚚 CAR Image */
+.car-img {
+  position: absolute;
+  width: 490px; /* whatever size you want */
+  height: auto; /* Ensure it takes up the available space */
+  top: 220px; /* adjust as needed */
+  left: 990px;
+  z-index: 10; /* make sure it's above the map */
+}
+}
+
+
+/* 🟢//////////🟢 Here starting the MEDIA SCREENS 🟢//////////🟢 */
+
+@media screen and (max-width: 480px) {
+  .app__findus {
+    margin-top: 0.2rem !important; /* ⚪ Top line separation */
+    padding-top: 15rem !important;
+    padding-bottom: 2.5rem !important;
+    margin-bottom: 2.009rem !important; /* ⚪ Bottom line separation */
+    height: auto; /* Let content define height */
+    border-bottom: 1px solid var(--color-golden); /* 🔥 Bottom separation border */
+  }
+
+  /* Center the Contact & Find Us title */
+  .app__findus-title8 {
+    margin-left: 0;
+    text-align: center;
+  }
+
+  .app__wrapper6 {
+    margin-top: 0 !important;
+    align-items: center;
+    text-align: center;
+  }
+
+  .app__wrapper6_info {
+    align-items: center;
+    text-align: center;
+    margin-top: -4rem;
+  }
+
+  /* MAP image */
+  .gpsmap-img {
+    width: 95%;
+    margin: 2rem auto;
+    margin-top: -100.5rem;
+    border-radius: 20px;
+    box-shadow: -6px -20px 20px 10px rgba(248, 178, 3, 0.66);
+  }
+
+  /* GPS SIGN Image */
+  .app__wrapper7_img2 {
+    position: absolute;
+    margin-left: -130px;
+    margin-top: 315px;
+    display: block; /* was invalid before */
+  }
+
+  .app__wrapper7_img2 img {
+    width: 35px;
+    height: auto;
+  }
+
+  /* Car Image */
+  .app__wrapper8_img3 {
+    position: absolute;
+    margin-top: 30.5rem;
+  }
+
+  .car-img {
+    width: 80%;
+    position: relative;
+    top: -1rem;
+    margin: -35rem auto 0 !important;
+  }
+
+  .app__wrapper6_img1 {
+    flex-direction: column;
+    padding-top: 1rem;
+  }
+
+  /* DESERT DELIVERY Text */
+  .headtext__cormorant6 {
+    font-family: var(--font-base);
+    color: var(--color-golden);
+    font-size: 8.8vw;
+    line-height: 83.2px;
+    letter-spacing: 0.04em;
+    text-transform: capitalize;
+    margin-top: 1px;
+  }
+
+  .app__wrapper6-content {
+    margin-top: 37rem;
+    width: 100%;
+    max-width: 100%;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  /* Opening Hours Title */
+  .p__cormorant6 {
+    margin: 114px 105px 29px 3px !important;
+    font-size: 20px;
+    text-align: center;
+    width: 100%;
+    padding: 0 1rem;
+  }
+
+  /* Opening Hours Times */
+  .p__opensans5 {
+    font-size: 19px !important;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0;
+    font-family: var(--font-base);
+    color: var(--color-white);
+    font-weight: 400;
+    letter-spacing: 0.04em;
+    line-height: 1.5 !important;
+    text-align: left;
+    box-sizing: border-box;
+  }
+
+  /* All orders must be... */
+  .p__opensans {
+    width: 100%;
+    margin: 0.1rem !important;
+    padding: 0 1rem;
+    font-size: 20px !important;
+    text-align: center;
+    box-sizing: border-box;
+  }
+
+
+/* DELIVERY AREAS - Media Query view only */
+@media screen and (max-width: 480px) {
+  .app__findus-links_delivery-areas {
+    position: absolute;
+    top: 45rem; /* ⬅️ Adjust this to place it ABOVE the GPS pin */
+    display: flex;
+    flex-direction: column;
+    align-items: center!important; /* ⬅️ Horizontally center text lines inside */
+    justify-content: center; /* ⬅️ Vertically center the content */
+    text-align: center;
+    width: auto;
+    z-index: 2;
+  }
+
+  //Title "Delivery Areas"
+.app__findus-links_delivery-areas h1.app__findus-headtext {
+    text-align: center;
+    font-size: 1.4rem;
+    color: var(--color-golden);
+    margin-bottom: 0.6rem;
+  }
+
+  //SPRING VALLEY - SUMMERLIN - HENDERSON
+  .app__findus-links_delivery-areas .p__opensans {
+    text-align: center !important;
+    display: block;
+    font-family: var(--font-base);
+    font-size: 0.95rem !important;
+    color: #AAAAAA;
+    margin: 0.1rem 0 !important;
+  }
+
+  /* General spacing for each Area word */
+  .app__findus-links_delivery-areas p {
+    line-height: 1.8; 
+    margin: 0.2rem 0;
+  }
+
+  .app__findus-links_delivery-areas p:not(:last-child) {
+    margin-bottom: 0.2rem;
+  }
+
+  .app__findus-links_delivery-areas p:nth-child(2) {
+    margin-top: 0.2rem;
+  }
+}
+
+
+  /* BECOME A CLIENT Button */
+  .custom__button_findus {
+    font-size: 17px;
+    padding: 0.5rem 2.5rem;
+    margin: 1.8rem auto 0 auto !important;
+    background-color: #dcca87;
+    color: var(--color-black);
+    font-family: var(--font-base);
+    text-shadow: 0.3px 0.5px black;
+    letter-spacing: 0.04em;
+    line-height: 28px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    display: block;
+  }
+}
+
+
+
+/* 🟢 📱 iPhone 14 Pro Max 🟢 */
+// @media screen and (max-width: 430px) {
+
+//   .app__findus {
+//     padding-top: 1rem !important; /*EXTEND or REDUCE space between the white line and the last element of the "BELOW section"*/
+//     margin-top: -27.05rem !important; /*This is the TOP ⚪WHITE LINE that separate each section*/
+//     padding-bottom: 0rem !important; /*EXTEND or REDUCE space between the white line and the last elemEnt of the ABOVE section*/
+//     margin-bottom: 0rem !important; /* It's the BOTTTOM ⚪WHITE LINE that separate each section. Override the bottom padding */
+//   }
+
+//  body .app__findus-title {
+//     display: flex;
+//     flex-direction: column;
+//     align-items: center; /* Centers horizontally */
+//     text-align: center; /* This centers the text */
+//     justify-content: center; /* Optional: centers vertically */
+//     width: 100%;
+//   }
+
+//   /* Contact FindUs */
+//   /*body .p__opensans10 {
+//     font-family: var(--font-base);
+//     color: var(--color-white);
+//     font-weight: 400;
+//     letter-spacing: 0.04em;
+//     line-height: 28px;
+//     font-size: 25px !important;
+//     line-height: 1.5;
+//     margin-top: 0px;
+//     margin-left: -129px !important;
+//   } */
+
+//   /* Spoon */
+//   /* body .spoon10__img {
+//     width: 75px;
+//     margin-top: -3px;
+//     margin-bottom: 25px;
+//     margin-left: 135px !important;
+//   } */
+
+//   .app__findus-title8 {
+//     margin-top: -10px;
+//     margin-left: -10rem;
+//   }
+
+//   /* Contact Section */
+//   .app__wrapper6 {
+//     display: flex;
+//     flex-direction: column; /* Stack text vertically */
+//     justify-content: flex-start; /* Align content to the top */
+//     align-items: flex-start; /* Align content to the left */
+//     min-height: 30vh;
+//     margin-top: -14rem;
+//   }
+
+//   /* Contact Information */
+//   .app__wrapper6_info {
+//     flex: 1;
+//     width: 100%;
+//     display: flex;
+//     justify-content: flex-start; /* Align text to the left */
+//     align-items: flex-start; /* Align items to the top */
+//     flex-direction: column;
+//     text-align: center; /* Align text to the left */
+//     margin-top: 2rem; /* Adjust vertical positioning */
+//   }
+
+//   /* Headline for FIND US */
+//   .headtext__cormorant6 {
+//     font-family: var(--font-base);
+//     color: var(--color-golden);
+//     font-size: 50px;
+//     line-height: 83.2px;
+//     letter-spacing: 0.04em;
+//     text-transform: capitalize;
+//     margin-top: -18px;
+//     margin-bottom: 16px;
+//     /* margin-left: 90px; */
+//     text-align: center !important; /* Align text to the left */
+//   }
+
+//   /* Text Content */
+//   .app__wrapper6-content {
+//     margin-top: 26rem;
+//   }
+
+//   /* Opening Hours Title */
+//   .p__cormorant6 {
+//     margin: 1rem;
+//     font-family: var(--font-base);
+//     color: var(--color-golden);
+//     font-weight: 700;
+//     letter-spacing: 0.04em;
+//     font-feature-settings: "tnum" on, "lnum" on;
+//     line-height: 29.9px;
+//     font-size: 23px;
+//     text-align: left; /* Align text to the left */
+//   }
+
+//   /* Opening Hours Text */
+//   body .p__opensans {
+//     margin-left: 0rem;
+//     font-family: var(--font-base);
+//     color: var(--color-white);
+//     font-weight: 400;
+//     letter-spacing: 0.04em;
+//     line-height: 28px;
+//     font-size: 26px;
+//     text-align: center; /* Align text to the left */
+//   }
+
+//   /* Opening Hours "Text" */
+//   body .p__opensans5 {
+//     margin-left: 0rem;
+//     font-family: var(--font-base);
+//     color: var(--color-white);
+//     font-weight: 400;
+//     letter-spacing: 0.04em;
+//     line-height: 1.5 !important;
+//     font-size: 20px;
+//     text-align: center; /* Align text to the left */
+//   }
+
+//   /* Wrapper for the images */
+//   .app__wrapper6_img1 {
+//     position: relative;
+//     display: flex;
+//     justify-content: center; /* Keep images centered */
+//     align-items: center;
+//     width: 100%; /* Ensures the image container spans the full width */
+//     padding-top: 2rem; /* Optional: add spacing to the top of the image */
+//   }
+//   /* Responsive for iPhone 14 Pro Max and similar (max-width: 430px) */
+ 
+//     .app__wrapper6_img1 img {
+//       width: 95% !important;
+//       margin-left: auto;
+//       margin-right: auto;
+//       margin-top: -1200px !important; /* Adjust as needed */
+//       display: block;
+//     }
+  
+
+//   /* GPS Map Night Image Styles */
+//   .gpsmapnight-img1 img {
+//     width: 404px; /* Adjust width size */
+//     height: auto; /* Maintain aspect ratio */
+//     margin-left: -800px;
+//     margin: 0 auto; /* This centers the image horizontally */
+//     margin-top: -750px;
+//     border-radius: 20px; /* Ensures that each angle is rounded */
+//     box-shadow: -20px -20px 20px 4px rgba(248, 178, 3, 0.31); /* Shadow effect */
+//   }
+
+//   /* MapSign Image */
+//   .app__wrapper7_img2 {
+//     position: absolute; /* Absolute positioning for better control */
+//   }
+//   /* === Desktop Styles for GPS-SIGN === */
+//   .app__wrapper7_img2 img {
+//     width: 100px; /* Image width */
+//     height: auto; /* Maintain aspect ratio */
+//     /* margin-left: 969px; /* Position it on the right */
+//     margin-top: 80px; /* Space from the top */
+//   }
+
+//   /* Wrapper for CAR IMAGE */
+//   .app__wrapper8_img3 {
+//     position: relative; /* Ensure the parent container allows absolute positioning */
+//     width: 100%; /* Ensure it spans the full width */
+//     height: auto; /* Ensure it takes up the available space */
+//     /* margin-top: -100px; */
+//   }
+//   /* Visit Us Button */
+//   .custom__button_findus {
+//     margin-top: 2rem;
+//     background-color: var(--color-crimson);
+//     color: var(--color-black);
+//     font-family: var(--font-base);
+//     font-weight: 700;
+//     letter-spacing: 0.04em;
+//     line-height: 28px;
+//     font-size: 18px;
+//     padding: 0.5rem 1.5rem;
+//     border-radius: 5px;
+//     border: none;
+//     outline: none;
+//     cursor: pointer;
+//     display: block; /* Ensures the button is a block element */
+//     margin-left: 7.5rem; /* Align button to the left */
+//   }
+//   /* 🏜️ Desert-themed gradient on hover */
+//   .custom__button_findus:hover {
+//     background: linear-gradient(to right, #dcca87 0%, #dcca87 90%);
+//     color: black;
+//   }
+// }
+
+
+/* Media Queries for Responsiveness */
+/* @media screen and (max-width: 768px) {
+  .app__findus {
+    padding: 2rem;
+  }
+
+  .app__wrapper4_info {
+    margin: 0;
+  }
+
+  .app__wrapper4-content {
+    margin-top: 1rem;
+  }
+
+  .app__wrapper4_img img {
+    width: 100%;
+    height: auto;
+  }
+
+  .custom__button {
+    width: 100%;
+  }
+} */

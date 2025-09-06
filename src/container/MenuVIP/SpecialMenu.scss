@@ -1,0 +1,582 @@
+
+/* 🖥️ SpecialMenu layout 🖥️ */
+
+.app__specialMenu {
+  background: var(--color-black); /* Background */
+  position: relative;
+  margin-top: 0rem !important; /*This is the TOP ⚪WHITE LINE that separate each section*/
+  padding-top: 0rem !important; /*EXTEND or REDUCE space between the white line and the last element of the "BELOW section"*/
+  padding-bottom: 2rem !important;/*EXTEND or REDUCE space between the white line and the last elemEnt of the ABOVE section*/
+  margin-bottom: 0rem!important; /* It's the BOTTTOM ⚪WHITE LINE that separate each section. Override the bottom padding */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;  /* This lets it grow naturally with content */
+  height: auto;       /* Let the height adjust to content */
+  overflow: visible; /* Temporarily set overflow to visible */
+  
+  /* 🔥 Add that line for separation borders */
+  // border-bottom: 0.01px solid var(--color-golden);
+}
+
+.p__opensans6 {
+  font-family: var(--font-base);
+  color: var(--color-white);
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  line-height: 38px;
+  font-size:11.1px !important; 
+} 
+
+/* Title (Topshelf Cellar's Special) */
+.app__specialMenu-title {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center; /* This centers the text */
+  width: 100%;
+  margin-top: 1rem;
+  margin-bottom: 1.5rem;
+  position: relative;
+}
+
+  /* TopShelf Cellar's Special*/
+  .headtext__cormorant5 {
+  margin-top: 1.5rem;
+  margin-bottom: 5rem;
+    font-family: var(--font-base);
+    color: var(--color-golden);
+    font-size: 3.35rem;
+    line-height: 2.5rem;
+    text-align: center;
+    letter-spacing: 0.04em;
+    text-transform: capitalize;
+  }
+
+  /* 👑 Crown section */
+.menu-icon3 { 
+  width: 40px; /*increase/decrease the 👑 Crown size*/
+  height: auto;
+  vertical-align: middle;
+  margin-top: -8.7rem;
+  // margin-bottom: -15px;
+}
+
+/* Custom Button1 "Made in France"*/
+.custom__button1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 1.5rem 0;
+  padding: 0.5rem 1.5rem;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  background-color: var(--color-crimson);
+  color: var(--color-black);
+  font-family: var(--font-base);
+  font-weight: bold;
+  letter-spacing: 0.04em;
+  line-height: 28px;
+  font-size: 18px;
+  margin-top: 4.5rem;
+  margin-bottom: 4rem;
+
+  transition: background 0.3s ease;
+}
+
+/* 🟦⬜🟥 French flag effect on hover */
+.custom__button1:hover {
+  background: linear-gradient(to right, blue 33%, white 34% 66%, red 67%);
+  color: black;
+}
+
+/* Main Container📦 (Ensures stability) */
+.app__specialMenu-container {
+  margin-top: -7rem !important; /* Allow to move up or down the whole container*/
+  width: 100%;
+  display: flex;
+  justify-content: space-between; /* Keeps elements on left and right */
+  align-items: center;
+  gap: 5rem; /* Set the gap between the main image & the texts content */
+}
+
+/* Sections Left & Right */
+.app__specialMenu-menu_wine,
+.app__specialMenu-menu_cocktails {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* Image in Center */
+.app__specialMenu-menu_img1 {
+  flex: 1.00; /* Keeps it in proportion */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 400px;
+  width: 450px; /* Increase from 430px to 500px or any desired size */
+}
+
+/* Image Bottle Veuve Clicquot */
+.app__specialMenu-menu_img1 img {
+  margin-top: -3rem; /* Positive margin so it doesn't float above */
+  margin-bottom: -30px;
+  width: 97%; /* Ensures the image scales with the container */
+  height: auto;
+  border-radius: 20px;
+  box-shadow: -3px -20px 20px 4px #bfa566cf;
+}
+
+/* Headers for "Fine Champagne" & "Paniers Gourmet" */
+.app__specialMenu-menu_heading {
+  font-family: var(--font-base);
+  font-weight: 600;
+  font-size: 45px;
+  color: var(--color-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 4rem;
+}
+
+/*🧴 Icons Sections*/
+.menu-icon4 { 
+  width: 48.2px; /*increase-decrease Icons size (Bottle, Paniers, French Map)*/
+  height: auto;
+  vertical-align: middle;
+  margin-bottom: -15px;
+}
+
+/* Menu Items */
+.app__specialMenu_menu_items {
+  display: flex;
+  flex-direction: column;
+  margin: 2rem 0;
+  width: 110%;
+}
+
+
+
+/* 🟢//////////🟢 Here starting the MEDIA SCREENS 🟢//////////🟢 */
+
+@media screen and (max-width: 480px) {
+  .app__specialMenu {
+    margin-top: 0rem !important; /* TOP ⚪WHITE LINE that separate each section*/
+    padding-top: 10rem !important;
+    margin-bottom: 0rem!important; /* BOTTTOM ⚪WHITE LINE that separate each section. Override the bottom padding */
+    padding-bottom:4rem !important;
+    min-height: auto;
+    
+    /* 🔥 Add these two lines for separation borders */
+     border-bottom: 1px solid var(--color-golden);
+  }
+
+/* TopShelf Cellar's Special*/
+  Body .headtext__cormorant5 {
+    font-size: 7.8vw;
+    line-height: 2rem;
+    margin-top: 2.8rem;
+    margin-bottom: 2.5rem;
+  }
+
+  /* 👑 Crown section */
+  .menu-icon3 {
+    width: 30px;
+    margin-top: -5.5rem;
+    margin-bottom: -1rem;
+  }
+
+  /* Custom Button1 "Made in France"*/
+  .custom__button1 {
+    margin-top: 4.5rem;
+    padding: 0.4rem 1rem;
+    font-size: 15px;
+    line-height: 24px;
+  }
+
+  /* Main Container📦 (Ensures stability) */
+  .app__specialMenu-container {
+    flex-direction: column;
+    margin-top: -3rem !important;
+    align-items: center;
+    gap: 5rem; /* Set the gap between the main image & the texts content */
+  }
+
+  /* Image in Center */
+  .app__specialMenu-menu_img1 {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  /* Image Bottle Veuve Clicquot */
+  .app__specialMenu-menu_img1 img {
+    margin-top: -5rem;
+    margin-bottom: 0px;
+    border-radius: 15px;
+  }
+
+  /* Headers for "Fine Champagne" & "Paniers Gourmet" */
+  .app__specialMenu-menu_heading {
+      margin-top: 1rem;
+    margin-bottom: -1rem;
+    font-size: 30px;
+     display: flex;
+  align-items: center;
+  justify-content: center;
+    gap:10px;
+  }
+
+/* Sections Paniers Gourmets */
+body .app__specialMenu-menu_cocktails {
+  margin-top: -1.9rem!important;
+  margin-bottom: 0rem!important;
+  font-size: 30px;
+  flex: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 8px;
+}
+
+
+  /*🧴 Icons Sections*/
+  .menu-icon4 {
+    width: 38px; /*increase-decrease Icons size (Bottle, Paniers, French Map)*/
+    height: auto;
+    vertical-align: middle;
+    margin-bottom: -10px;
+  }
+
+  /* Menu Items */
+  body .app__specialMenu_menu_items {
+   display: flex;
+  //  flex-direction: flex;
+   width: 100%!important;
+   margin: 1.2rem 2.7rem;
+   margin-left: -2.3rem; /* adjust this value to move it left */
+}
+
+  .p__opensans6 {
+    font-size: 10px !important;
+    line-height: 32px;
+  }
+
+}
+
+/* 🟡 ( 📱 iPhone 12 Pro 📱 - 390 x 844) 🟡 */
+// @media only screen  /* Styles specific to iPhone 12 Pro */
+//   and (min-device-width: 390px) 
+//   and (max-device-width: 390px)
+//   and (min-device-height: 844px)
+//   and (max-device-height: 844px)
+//   and (-webkit-device-pixel-ratio: 3) { 
+
+//     body .app__specialMenu {
+//       padding-top: 10rem !important; /* Reduce padding-top to minimize the gap */
+//       margin-top: 0.06rem !important; /* ⚪This is the ⚪WHITE LINE that separate each section*/
+//       padding-bottom: 2.2rem !important; /*EXTEND or REDUCE space between the white line and the last elemEnt of the ABOVE section*/
+//       margin-bottom: 0.069rem!important; /*⚪It's the BOTTTOM ⚪WHITE LINE that separate each section. Override the bottom padding */
+//       background: var(--color-black);
+//       position: relative;
+//       display: flex;
+//       flex-direction: column;
+//       align-items: center;
+//       justify-content: flex-start;
+//       min-height: auto;
+//       overflow: visible;
+//     }
+    
+// /* Adjusting the title and content to move them down */
+// .app__specialMenu-title {
+//   margin-top: -2rem; /* Adjust to move content lower */
+// }
+
+// /* TopShelf Cellar's Special*/
+// .headtext__cormorant5 {
+//   margin-top: 0.5rem!important;
+//   margin-bottom: 5rem;
+//     font-family: var(--font-base);
+//     color: var(--color-golden);
+//     font-size: 44px;
+//     line-height: 2.5rem;
+//     text-align: center;
+//     letter-spacing: 0.04em;
+//     text-transform: capitalize;
+//   }
+
+
+// /* Main Container (Ensures stability) */ /* iPhone 12 Pro Max */
+// .app__specialMenu-container{ /*📦 */
+//   background: var(--color-black);
+//   width: 100%;
+//   display: flex;
+//   justify-content: space-between; /* Keeps elements on left and right */
+//   align-items: center;
+//   gap: 6rem; /* Set the gap between the main image & the texts content */
+//   margin-top: -5rem! important;  /* Adjust to give some space between sections */ 
+//   display: flex;
+//   flex-direction: column;
+//   align-items: center;
+//   justify-content: center;
+//   text-align: center;
+//   width: 100%;
+//   max-width: 1200px;
+//   gap: 1rem;
+//   z-index: 2;
+// }
+// /* Image in Center */
+// .app__specialMenu-menu_img1 {
+//   flex: 1.00; /* Keeps it in proportion */
+//   display: flex;
+//   justify-content: center;
+//   align-items: center;
+//   max-width: 300px;
+//   width: 450px; /* Increase from 430px to 500px or any desired size */
+//   margin-top: 9rem; /* Adjust to give some space between sections */
+//   margin-bottom: 4rem;
+// }
+
+// /* Image Bottle Veuve Clicquot */
+// .app__specialMenu-menu_img1 img {
+//   margin-top: -9rem;
+//   margin-bottom: -30px;
+//   width: 100%; /* Ensures the image scales with the container */
+//   height: auto;
+//   border-radius: 20px;
+//   box-shadow: -3px -20px 20px 4px #bfa566cf;
+// }
+
+// /* Headers for FINE CHAMPAGNES & PAMIERS GOURMETS */
+// .app__specialMenu-menu_heading {
+//   font-family: var(--font-base);
+//   font-weight: 600;
+//   font-size: 45px;
+//   color: var(--color-white);
+//   display: flex;
+//   align-items: center;
+//   justify-content: center;
+//   margin-top: 2.5rem;
+//   gap: -14px;
+// }
+// /*Icons for Sections / /* increase the the Golden Crown 👑 size */
+// .menu-icon3 { 
+//   width: 45px; /*increase the 👑 size*/
+//   height: auto;
+//   vertical-align: middle;
+//   margin-top: -60px;
+//   margin-bottom: -25px;
+// }
+// .menu-icon4 { /* French Map;🧴 Bottle Champagne*/
+//   width: 65px;
+//   height: auto;
+//   /* vertical-align: middle; */
+//   margin-bottom: -15px;
+// }
+// /* .app__aboutus-title {
+//   margin-bottom: -1rem;
+//   margin-top: -6rem;
+//   font-family: var(--font-base);
+//   font-weight: 600;
+//   color: var(--color-white);
+//   text-align: center;
+//   text-align: center;
+// } */
+
+// /* iPhone 14 Pro Max */
+// /* Keep button centered */
+//   .custom__button1 {
+//     background-color: var(--color-crimson);
+//     color: var(--color-black);
+//     font-family: var(--font-base);
+//     font-weight: 700;
+//     font-weight: bold;
+//     letter-spacing: 0.04em;
+//     line-height: 28px;
+//     font-size: 18px;
+//     padding: 0.5rem 1.5rem;
+//     border-radius: 5px;
+//     border: none;
+//     outline: none;
+//     cursor: pointer;
+//     display: block;
+//     /* margin-left: 7rem; /*Horizontally centers block-level element */
+//     margin-top: 2rem; /* Move the button lower to avoid overlap */
+//     margin-bottom: 4rem;
+//   }
+//   /* Menu Items */
+// .app__specialMenu_menu_items {
+//   display: flex;
+//   flex-direction: column;
+//   margin: 1.2rem 0!important;
+//   width: 85%!important;
+// }
+// }
+
+
+
+
+
+
+
+// /* 🟢 📱 iPhone 14 Pro Max 🟢 */
+// @media screen and (max-width: 430px) {
+  
+//   .app__specialMenu {
+//     padding-top: 5.5rem !important; /* Reduce padding-top to minimize the gap */
+//     margin-top: 0.06rem !important; /* ⚪This is the ⚪WHITE LINE that separate each section*/
+//     padding-bottom: 2.2rem !important; /*EXTEND or REDUCE space between the white line and the last elemEnt of the ABOVE section*/
+//     margin-bottom: 0.069rem!important; /*⚪It's the BOTTTOM ⚪WHITE LINE that separate each section. Override the bottom padding */
+//     background: var(--color-black);
+//     position: relative;
+//     display: flex;
+//     flex-direction: column;
+//     align-items: center;
+//     justify-content: flex-start;
+//     min-height: auto;
+//     overflow: visible;
+//   }
+
+// /* Adjusting the title and content to move them down */
+// .app__specialMenu-title {
+//   margin-top: -2rem; /* Adjust to move content lower */
+// }
+
+// /* TopShelf Cellar's Special*/
+// .headtext__cormorant5 {
+//   margin-top: 1.5rem;
+//   margin-bottom: 5rem;
+//     font-family: var(--font-base);
+//     color: var(--color-golden);
+//     font-size: 44px;
+//     line-height: 2.5rem;
+//     text-align: center;
+//     letter-spacing: 0.04em;
+//     text-transform: capitalize;
+//   }
+
+
+// /* Main Container (Ensures stability) */ /* iPhone 14 Pro Max */
+// .app__specialMenu-container{ /*📦 */
+//   background: var(--color-black);
+//   width: 100%;
+//   display: flex;
+//   justify-content: space-between; /* Keeps elements on left and right */
+//   align-items: center;
+//   gap: 6rem; /* Set the gap between the main image & the texts content */
+//   margin-top: -5rem! important;  /* Adjust to give some space between sections */ 
+//   display: flex;
+//   flex-direction: column;
+//   align-items: center;
+//   justify-content: center;
+//   text-align: center;
+//   width: 100%;
+//   max-width: 1200px;
+//   gap: 1rem;
+//   z-index: 2;
+// }
+
+
+// /* Image in Center */
+// .app__specialMenu-menu_img1 {
+//   flex: 1.00; /* Keeps it in proportion */
+//   display: flex;
+//   justify-content: center;
+//   align-items: center;
+//   max-width: 300px;
+//   width: 450px; /* Increase from 430px to 500px or any desired size */
+//   margin-top: 9rem; /* Adjust to give some space between sections */
+//   margin-bottom: 4rem;
+// }
+
+// /* Image Bottle Veuve Clicquot */
+// .app__specialMenu-menu_img1 img {
+//   margin-top: -9rem;
+//   margin-bottom: -30px;
+//   width: 100%; /* Ensures the image scales with the container */
+//   height: auto;
+//   border-radius: 20px;
+//   box-shadow: -3px -20px 20px 4px #bfa566cf;
+// }
+
+// /* Headers for FINE CHAMPAGNES & PAMIERS GOURMETS */
+// .app__specialMenu-menu_heading {
+//   font-family: var(--font-base);
+//   font-weight: 600;
+//   font-size: 45px;
+//   color: var(--color-white);
+//   display: flex;
+//   align-items: center;
+//   justify-content: center;
+//   margin-top: 2.5rem;
+//   gap: -14px;
+// }
+// /*Icons for Sections / /*increase the Golden Crown 👑 size */
+// .menu-icon3 { 
+//   width: 45px; /*increase the 👑 size*/
+//   height: auto;
+//   vertical-align: middle;
+//   margin-top: -60px;
+//   margin-bottom: -25px;
+// }
+// .menu-icon4 { /* French Map;🧴 Bottle Champagne*/
+//   width: 65px;
+//   height: auto;
+//   /* vertical-align: middle; */
+//   margin-bottom: -15px;
+// }
+
+// /* Keep button centered / iPhone 14 Pro Max */
+//   .custom__button1 {
+//     background-color: var(--color-crimson);
+//     color: var(--color-black);
+//     font-family: var(--font-base);
+//     font-weight: 700;
+//     font-weight: bold;
+//     letter-spacing: 0.04em;
+//     line-height: 28px;
+//     font-size: 18px;
+//     padding: 0.5rem 1.5rem;
+//     border-radius: 5px;
+//     border: none;
+//     outline: none;
+//     cursor: pointer;
+//     display: block;
+//     /* margin-left: 7rem; /*Horizontally centers block-level element */
+//     margin-top: 2rem; /* Move the button lower to avoid overlap */
+//     margin-bottom: 4rem;
+//   }
+
+//   /* Menu Items */
+// .app__specialMenu_menu_items {
+//   display: flex;
+//   flex-direction: column;
+//   margin: 0.8rem 0;
+//   width: 90%;
+// }
+// }
+
+// /* ✅ CLOSE media query */
+
+
+
+
+
+
+
+
+//   /* iPhone 14 Pro Max */
+//   /* Ensure the sections are not pushed too far apart */
+//   /*.app__aboutus-content_services,
+//   .app__aboutus-content_history {
+//     margin-top: 2em; /* Add a little space if needed */
+ 

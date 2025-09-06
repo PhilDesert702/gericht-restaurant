@@ -1,0 +1,70 @@
+.app__menuitem {
+    width: 100%;
+    margin: 0.1rem 0rem;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.app__menuitem-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.app__menuitem-sub {
+    width: 100%;
+    margin-top: -0.4rem;
+    margin-bottom: 1rem;
+}
+
+.app__menuitem-name {
+    flex: 1;
+    margin-top: -0.5rem;
+}
+
+.app__menuitem-dash {
+    width: 40px; /* Dash lengh */
+    height: 1px;
+    background: var(--color-golden);
+    margin: 0 1rem;
+}
+
+.app__menuitem-price {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+
+
+
+
+/* 🟢//////////🟢 Here starting the MEDIA SCREENS 🟢//////////🟢 */
+
+@media (max-width: 480px) {
+  .app__menuitem {
+    margin: 2.7rem 2.9rem; /* Increase spacing verticaly & horizontally */
+  }
+
+  .app__menuitem-head {
+    flex-direction: column; /* Stack name, dash, price vertically */
+    align-items: flex-;
+  }
+
+  .app__menuitem-dash {
+    width: 60px; /* Slightly shorter dash for smaller screens */
+  }
+
+  .app__menuitem-price {
+    margin-top: 0.3rem;
+  }
+
+  .app__menuitem-sub {
+  font-size: 14px; /* Optional: shrink description text slightly */
+  margin-top: 0rem;
+  margin-left: -0.5rem; 
+  // white-space: nowrap; /* force all text to stay on one line */
+    max-width: 110%; /* allow full page width */
+  width: 110%;      /* or set exact width like 800px */
+}
+}

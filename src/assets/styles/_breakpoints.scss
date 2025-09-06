@@ -1,0 +1,13 @@
+ @import './variables';
+ 
+ 
+ // Your SCSS device map goes here ✅
+$devices: (
+  "Galaxy-Z-Fold-5": (min-width: 340px, max-width: 348px, min-height: 880px, max-height: 890px),
+  "Galaxy-S8":       (min-width: 359px, max-width: 361px, min-height: 739px, max-height: 741px),
+  "Galaxy-S20-Ultra":(min-width: 411px, max-width: 413px, min-height: 914px, max-height: 916px),
+  "iPhone-SE":       (min-width: 375px, max-width: 380px, min-height: 667px, max-height: 670px),
+  "iPhone-12":       (min-width: 390px, max-width: 390px, min-height: 844px, max-height: 844px),
+  "iPhone-XS-Max":   (min-width: 414px, max-width: 414px, min-height: 896px, max-height: 896px),
+  "iPhone-14-ProMax":(min-width: 430px, max-width: 430px, min-height: 932px, max-height: 932px),
+);

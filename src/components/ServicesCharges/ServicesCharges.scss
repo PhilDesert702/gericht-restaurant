@@ -1,0 +1,31 @@
+
+/*  MODEL page Taken from the MenuItem.css */
+
+.app__servicessharges {
+    width: 100%;
+    margin: 1rem 0;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.app__servicessharges-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.app__servicessharges-sub {
+    width: 100%;
+    margin-top: 0.2rem;
+}
+
+.app__servicessharges-name {
+    flex: 1;
+}
+
+.app__servicessharges-price {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+}

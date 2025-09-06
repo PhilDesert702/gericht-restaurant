@@ -1,0 +1,906 @@
+
+/* 💻 Header layout (min-width: 1025px)💻  */
+@media screen and (min-width: 1025px) {
+
+.app__header1 {
+  margin-top: 0;  /* TOP ⚪WHITE LINE that separate each section*/
+  padding-top: 12rem !important;  
+  padding-bottom: 0rem !important;
+  margin-bottom: 1rem; /*⚪ Thickness BOTTOM LINE that separates each section.*/
+  height: auto; /* Let content define height */
+  background-color: var(--color-black);
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  align-items: center;
+  min-height: 40vh!important;
+  overflow: visible;
+  gap: 2rem;
+  z-index: 5;
+  text-align: left;
+  width: 100%;
+      /* 🔥 Add these two lines for separation borders */
+  // border-top: 1px solid var(--color-golden);
+  // border-bottom: 1px solid var(--color-golden);
+}
+
+// "WITH" SubHeading.scss
+body .header__custom-subheading {
+  position: absolute; /* Remove it from the normal flow */
+  top: 115px;         /* Shift it upward; adjust the value as needed */
+  left: 380px;           /* Align it at the right side; change if you need a margin */
+  display: flex;      /* Use flex if you want the text and spoon to sit side by side */
+  align-items: center;
+
+  /* Optional: add some spacing between the "With" text and the spoon */
+  .subheading,
+  .subheading__spoon {
+    margin: 0 5px;
+  }
+
+  .subheading {
+    p {
+      /* You can add additional text styling here if needed */
+      font-size: 26px;
+      color: #c4a96d;
+      font-style: italic;
+    }
+  }
+
+  .subheading__spoon {
+    width: 50px; /* adjust size as needed */
+    height: auto;
+  }
+}
+
+/* 'With' Text - Note: that code set all other 'Title' sections*/
+   .p__opensans1 {
+    font-size: 23px !important;
+    line-height: 1.5;
+    color: var(--color-white);
+    font-family: var(--font-base);
+    font-weight: 400;
+    margin-top: 40px!important;
+    margin-bottom: -7px;
+    margin-left: 5px;
+  }
+
+/* Spoon under the "With" */
+  body .spoon__img {
+    width: 50px!important;
+    margin-top: 0.2rem;
+    margin-left: 10px!important;
+  }
+
+.p__opensans {
+  font-family: var(--font-base);
+  color: var(--color-white);
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  line-height: 28px;
+  font-size: 21.1px !important;
+}
+
+body .app__wrapper1_info1_title {
+margin-top: 100px;
+}
+
+.delivery-title {
+  transform: translateY(0px);
+  position: relative;
+  display: inline-block;
+  font-family: var(--font-base);
+  color: var(--color-golden);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: capitalize;
+  line-height: 100px;
+  font-size: 5vw;
+  max-width: 100%;
+  text-align: left;
+  margin: 0;
+}
+
+.lv-text {
+  position: relative;
+  display: inline-block;
+}
+
+ /* 👑 Crown */
+.menu-icon0 {
+  position: absolute;
+  width: 2.2vw;
+  max-width: 34px;
+  height: auto;
+  top: 116px;
+  left: 95%;
+  transform: translateX(-50%);
+}
+
+.get-to-your-door-text {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 50px;
+}
+
+.get-to-your-door-text .p__cormorant {
+  margin-top: -90px;
+  margin-bottom: -1px;
+  margin-left: -25px;
+  font-size: 34px;
+  font-weight: 500
+}
+
+// .get-to-your-door-text .spoon__img {
+//   width: 60px;
+//   height: auto;
+//   margin-left: 30px ;
+// }
+
+/* Trader Joe's*/
+.headtext__cormorant8 {
+  transform: translateY(30px);
+  margin-left: 0px;
+  font-family: var(--font-base);
+  color: var(--color-golden);
+  font-size: 80px;
+  line-height: 83.2px;
+  letter-spacing: 0.04em;
+  text-transform: capitalize;
+}
+
+.app__wrapper1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 30vh;
+  width: 100%;
+  margin-top: 0;
+  padding-top: 2rem;
+}
+
+.app__wrapper1_info1 {
+  position: relative;
+  z-index: 1;
+  margin-top: -3rem;
+  margin-left: 0rem;
+  flex: 1;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-direction: column;
+}
+
+.app__wrapper1_img1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 48%;
+  padding: 0;
+  margin: 0;
+  position: relative;
+  z-index: 1;
+}
+
+.styled-image {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 20px;
+  box-shadow: 20px -13px 20px 7px rgba(220, 202, 135, 0.68);
+  position: relative;
+  z-index: 2;
+  margin: 0 auto;
+  margin-top: 0 !important;
+}
+
+.custom__button {
+  background-color: var(--color-crimson);
+  color: var(--color-black);
+  font-family: var(--font-base);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 28px;
+  font-size: 18px;
+  padding: 0.5rem 1.5rem;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  display: inline-block;
+  margin-left: 5rem;
+  margin-top: 4rem!important;
+  margin-bottom: 18rem;
+  text-align: left;
+}
+
+.custom__button:hover {
+  background: linear-gradient(to right, #dcca87 0%, #dcca87 90%);
+  color: black;
+}
+}
+
+@media screen and (min-width: 1025px) {
+  .app__wrapper1_img1 .styled-image {
+    margin-top: -1rem !important;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+@media screen and (min-width: 200px) and (max-width: 1024px) {
+  .app__wrapper1_img1 .styled-image {
+    margin-left: 0 !important;
+    margin-top: 0 !important;
+     border-radius: 20px;
+  box-shadow: -19px -20px 20px 7px rgba(220, 202, 135, 0.68);
+  }
+}
+
+/* 🟢//////////🟢 Here starting the MEDIA SMALL SCREENS 🟢//////////🟢 */
+/* ===========================================================
+   📱      MOBILE SPECIFIC (Max-width: 480px)     📱
+   =========================================================== */
+@media screen and (min-width: 320px) and (max-width: 480px) {
+
+  body .app__header1 {
+    justify-content: center;
+    flex-direction: column-reverse;
+    align-items: center
+  }
+
+  body .app__wrapper1 {
+    margin-top: -1rem !important; /*⚪It's the thickness TOP LINE that separates each section */
+    padding-top: 28rem !important;
+    padding-bottom: 2rem !important;
+    margin-bottom: 0.05rem !important; /*⚪It's the thickness BOTTTOM LINE that separates each section.*/
+    width: 100% !important;
+    max-width: 100% !important;
+    transform: none !important;
+    position: relative !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+      /* 🔥 Add these two lines for separation borders */
+   border-bottom: 1px solid var(--color-golden);
+  }
+
+  .app__wrapper1_info1 .app__wrapper1_text {
+    margin-left: auto !important;
+    margin-right: auto !important;
+    text-align: center !important;
+    align-items: center !important;
+  }
+  
+  body .app__wrapper1_info1 {
+    margin-top: -16rem!important;
+    width: 100% !important;
+    text-align: center !important;
+    margin-bottom: 1.5rem !important;
+    z-index: 2 !important;
+  }
+
+  body .app__wrapper1_img1 {
+    width: 100% !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    z-index: 1 !important;
+    transform: translateY(-320px);/* Move image up or down */
+  }
+
+  body .styled-image {
+    display: block !important;
+    margin: 0 auto !important;
+    width: 94.5% !important; /* 🔍 THIS LINE CONTROLS THE iMAGE SIZE */
+    max-width: none !important;
+    height: auto !important;
+    position: relative !important;
+    top: 0 !important;
+    left: auto !important;
+    right: auto !important;
+    transform: translateX(13px)!important; /* Move image to the right */
+  }
+
+// .app__header1-title {
+//    font-size: 1.5rem;
+//     margin-top: 0rem;  /* Pull up title */
+//     margin-bottom: 0.5rem;
+//     margin-left: 0;  /* Center title */
+//     text-align: center;
+//   }
+
+
+  /* "With" text */
+  body .p__opensans1 {
+    margin-top: -2rem!important;
+    margin-bottom: -7px;
+    margin-left: -13px!important;
+    font-family: var(--font-base);
+    color: var(--white);
+    font-weight: 400;
+    letter-spacing: 0.04em;
+    line-height: 28px;
+    line-height: 1.5;
+    font-size: 23px !important;
+  }
+
+   /* Spoon under the "With" - Note: That code set up all other Spoon sections*/
+  body .spoon__img {
+    width: 48px!important;
+    margin-top: 0.3rem!important;
+    margin-left: -10px!important;
+  }
+
+.desert-word {
+  display: inline-block;
+  margin-left: 1vw; // Try -1vw, adjust to -0.5vw or -10px for finer control
+}
+
+ .delivery-title {
+  color: var(--color-golden);
+  font-size: 7.8vw;
+  line-height: 1.2;
+  text-align: center;
+  margin-top: -2rem !important;
+  margin-left: -5.3vw; /* 🔄 Move the whole block to the left */
+  display: inline-block;
+  position: relative;
+}
+
+  .lv-text {
+    position: relative;
+    display: inline-block;
+  }
+
+  /* 👑 Crown */
+  .menu-icon0 {
+    position: absolute;
+    width: 3.9vw;
+    max-width: 35px;
+    height: auto;
+    top: 37.6px;
+    left: 95%;
+    transform: translateX(-50%);
+  }
+
+  .get-to-your-door-text {
+    font-size: 0.475rem;
+    margin-top: 4rem;
+    margin-bottom: 0.1rem;
+
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    margin-left: 0rem !important;
+    margin-right: auto !important;
+  }
+
+  /* Set the text of "get-to-your-door" */
+  .p__cormorant {
+    font-family: var(--font-base);
+    color: var(--color-white);
+    font-weight: 700;
+    letter-spacing: 0em;
+    font-feature-settings: "tnum" on, "lnum" on;
+    line-height: 29.9px;
+    font-size: 20px !important;
+  }
+
+  /* "get-to-your-door" Spoon Image */
+  .get-to-your-door-text .spoon__img {
+    width: 52px;
+    height: auto;
+    margin-left: 0;
+  }
+
+  /* Trader Joe's */
+  .headtext__cormorant8 {
+    // font-family: var(--font-base);
+    color: var(--color-golden);
+    font-size: 2.225rem;
+    line-height: 5.2rem;
+    text-align: center !important;
+    margin-top: -1.9rem;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+
+  .custom__button {
+    font-size: 0.875rem;
+    padding: 0.625rem 0.9375rem;
+    margin-top: 0.625rem !important;
+    margin-bottom: 0rem !important;
+    display: block !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    text-align: center !important;
+  }
+  .custom__button:hover {
+  background: linear-gradient(to right, #dcca87 0%, #dcca87 90%);
+  color: black;
+}
+}
+
+
+/* ===========================================================
+   📱      Standart LAPTOP (Max-width: 1366px)     📱
+   =========================================================== */
+@media screen and (min-width: 1280px) and (max-width: 1366px) {
+
+body .app__header1.section__padding {
+  margin-top: 0;  /* TOP ⚪WHITE LINE that separate each section*/
+  padding-top: 18rem !important;  
+  padding-bottom: -1.5rem !important;
+  margin-bottom: 1rem; /*⚪ Thickness BOTTOM LINE that separates each section.*/
+    transform: none !important;
+    position: relative !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    justify-content: flex-start !important;
+    padding-left: 3rem !important; // Add padding from the left screen edge
+
+  background-color: rgba(255, 0, 0, 0.1); // red
+
+   /* 🔥 Add these two lines for separation borders */
+   // border-bottom: 1px solid var(--color-golden);
+   border: 1px solid red;
+}
+
+
+
+
+// "WITH" SubHeading.scss
+body .header__custom-subheading {
+  position: absolute; /* Remove it from the normal flow */
+  top: 100px;         /* Shift it upward; adjust the value as needed */
+  left: 158px;           /* Align it at the right side; change if you need a margin */
+  display: flex;      /* Use flex if you want the text and spoon to sit side by side */
+  align-items: center;
+
+  /* Optional: add some spacing between the "With" text and the spoon */
+  .subheading,
+  .subheading__spoon {
+    margin: 0 5px;
+  }
+
+  .subheading {
+    p {
+      /* You can add additional text styling here if needed */
+      font-size: 26px;
+      color: #c4a96d;
+      font-style: italic;
+    }
+  }
+
+  .subheading__spoon {
+    width: 50px; /* adjust size as needed */
+    height: auto;
+  }
+}
+
+.get-to-your-door-text {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 50px;
+}
+
+.get-to-your-door-text .p__cormorant {
+  margin-top: -90px;
+  margin-bottom: -1px;
+  margin-left: -26px;
+  font-size: 34px;
+  font-weight: 500;
+}
+
+  body .app__wrapper1_info1 {
+    margin-top: -6rem!important; // MOVE UP ALL THE HEADER BLOCK
+    width: 100% !important;
+    text-align: center !important;
+    margin-bottom: 0rem !important;
+    z-index: 2 !important;
+    background-color: rgba(0, 255, 0, 0.1); // green
+  }
+
+  body .app__wrapper1_img1 {
+    width: 100% !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    z-index: 1 !important;
+    transform: translateY(-620px);/* Move image up or down */
+    background-color: rgba(0, 0, 255, 0.1); // blue
+  }
+
+  body .styled-image {
+    display: block !important;
+    margin: 0 auto !important; 
+    width: 58% !important; /* 🔍 THIS LINE CONTROLS THE iMAGE SIZE */
+    max-width: none !important;
+    height: auto !important;
+    position: relative !important;
+    top: 0 !important;
+    left: auto !important;
+    right: -17rem !important;
+    transform: translateX(13px)!important; /* Move image to the right */
+  }
+}
+
+/* ===========================================================
+   📱📲      TABLET SPECIFIC (481px - 1024px)     📲📱
+   =========================================================== */
+@media screen and (min-width: 481px) and (max-width: 1024px) {
+
+  body .app__header1 {
+    justify-content: center;
+    flex-direction: column-reverse;
+    align-items: center;
+    margin-bottom: -10rem;
+    padding-bottom: -30rem !important;
+  }
+
+  body .app__wrapper1 {
+    margin-top: -0.5rem !important;
+    padding-top: 30rem !important;
+    padding-bottom: 2rem !important;
+    margin-bottom: 0.06rem !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    transform: none !important;
+    position: relative !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    border-bottom: 1px solid var(--color-golden);
+  }
+
+  .app__wrapper1_info1.app__wrapper1_text {
+    margin-left: auto !important;
+    margin-right: auto !important;
+    text-align: center !important;
+    align-items: center !important;
+  }
+
+  body .app__wrapper1_info1 {
+    margin-top: -18rem;
+    width: 100% !important;
+    text-align: center !important;
+    margin-bottom: 2rem !important;
+    z-index: 2 !important;
+  }
+
+  body .app__wrapper1_img1 {
+    width: 100% !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    z-index: 1 !important;
+    transform: translateY(-290px); /* Slightly less shift than mobile */
+  }
+
+  body .styled-image {
+    display: block !important;
+    margin: 0 auto !important;
+    width: 92% !important;
+    max-width: none !important;
+    height: auto !important;
+    position: relative !important;
+    transform: translateX(10px) !important;
+  }
+
+  body .p__opensans1 {
+    margin-top: -2rem !important;
+    margin-bottom: -5px;
+    margin-left: -10px !important;
+    font-family: var(--font-base);
+    color: var(--white);
+    font-weight: 400;
+    letter-spacing: 0.04em;
+    line-height: 1.5;
+    font-size: 24px !important;
+  }
+
+  body .spoon__img {
+    width: 52px !important;
+    margin-top: 0.4rem !important;
+    margin-left: -8px !important;
+  }
+
+  .desert-word {
+    display: inline-block;
+    margin-left: 0vw;
+  }
+
+  .delivery-title {
+    color: var(--color-golden);
+    font-size: 6.8vw;
+    line-height: 1.2;
+    text-align: center;
+    margin-top: -2rem !important;
+    margin-left: -4vw;
+    display: inline-block;
+    position: relative;
+  }
+
+  .lv-text {
+    position: relative;
+    display: inline-block;
+  }
+
+  .menu-icon0 {
+    position: absolute;
+    width: 3.5vw;
+    max-width: 34px;
+    height: auto;
+    top: 37px;
+    left: 95%;
+    transform: translateX(-50%);
+  }
+
+  .get-to-your-door-text {
+    font-size: 0.525rem;
+    margin-top: 4rem;
+    margin-bottom: 0.1rem;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    margin-left: 0rem !important;
+    margin-right: auto !important;
+  }
+
+  .p__cormorant {
+    font-family: var(--font-base);
+    color: var(--color-white);
+    font-weight: 700;
+    letter-spacing: 0em;
+    line-height: 29.9px;
+    font-size: 22px !important;
+  }
+
+  .get-to-your-door-text .spoon__img {
+    width: 56px;
+    height: auto;
+    margin-left: 0;
+  }
+
+  .headtext__cormorant8 {
+    color: var(--color-golden);
+    font-size: 2.5rem;
+    line-height: 5.2rem;
+    text-align: center !important;
+    margin-top: -1.7rem;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+
+  .custom__button {
+    font-size: 0.9rem;
+    padding: 0.75rem 1rem;
+    margin-top: 0.625rem !important;
+    margin-bottom: 0rem !important;
+    display: block !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    text-align: center !important;
+  }
+
+  .custom__button:hover {
+    background: linear-gradient(to right, #dcca87 0%, #dcca87 90%);
+    color: black;
+  }
+}
+
+
+/* ===========================================================
+   🍎 iPHONE MEDIA QUERIES 🍎
+   =========================================================== */
+
+/* 🔴 iPhone 4 (3.5" - 320 x 480) - Portrait */
+@media screen and (min-width: 20em) and (max-width: 20em) and (min-height: 30em) and (max-height: 30em) {
+  body {
+    background-color: crimson !important;
+    border: 0.3125rem solid crimson !important;
+  }
+
+  // body .app__header1 {
+  //   margin-top: 0rem !important; /*⚪*/
+  //   padding-top: 1rem !important;
+  //   padding-bottom: 1rem !important;
+  //   margin-bottom: 1rem !important; /*⚪*/
+  // }
+
+  body .app__wrapper1_img1 {
+    width: 100% !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    z-index: 1 !important;
+    transform: translateY(-310px);
+  }
+
+  body .styled-image {
+    display: block !important;
+    margin: 0 auto !important;
+    max-width: 100% !important;
+    height: auto !important;
+    position: relative !important;
+    top: 28.3rem !important;
+    transform: none !important;
+  }
+
+  body .app__wrapper1_info1 {
+    margin-top: 7rem !important;
+    z-index: 2 !important;
+    width: 100% !important;
+    text-align: center !important;
+  }
+
+  .delivery-title {
+    margin-top: 0rem !important;
+    margin-left: -1rem;
+    margin-bottom: -0.5rem;
+    font-size: 7.2vw;
+    line-height: 1.2;
+    text-align: center;
+  }
+
+  .lv-text {
+    position: relative;
+    display: inline-block;
+  }
+
+  /* 👑 Golden-Crown */
+  .menu-icon0 {
+    position: absolute;
+    width: 4.2vw;
+    max-width: 2.125rem;
+    top: 1.72rem;
+    left: 96%;
+    transform: translateX(-50%);
+  }
+
+  body .get-to-your-door-text {
+    font-size: 0.375rem;
+    margin-top: 3rem !important;
+    margin-bottom: 0.1rem !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    margin-left: 0rem !important;
+    margin-right: auto !important;
+  }
+
+  .p__cormorant {
+    font-size: 21px !important;
+  }
+
+  .get-to-your-door-text .spoon__img {
+    width: 40px;
+  }
+
+  .headtext__cormorant8 {
+    font-size: 1.845rem;
+    margin-top: -2rem;
+    text-align: center !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+
+  body .custom__button {
+    font-size: 0.875rem;
+    padding: 0.425rem 1.5rem !important;
+    margin-top: 0.5rem !important;
+    margin-bottom: 0rem !important;
+    display: block !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    text-align: center !important;
+  }
+}
+
+/* 🔴 iPhone 5 (4" - 320 x 568) 🔴 */
+@media screen and (min-width: 20em) and (max-width: 20em) and (min-height: 35.5em) and (max-height: 35.5em) {
+  /* Same content as iPhone 4 block (already included above) */
+  /* You can merge adjustments or keep distinct if behavior differs slightly */
+}
+
+
+/* ⭐ 📱 iPhone XS (375px) 📱 ⭐ Portrait - SAFARI at 100% Zoom */
+@media (min-width: 375px) and (max-width: 379px) {
+
+  body {
+    background-color: #dcca87;
+    // border: 10px solid #dcca87;
+  }
+  .app__header1 {
+    padding: 1.5rem 1rem;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+
+    .app__header1-img {
+      max-width: 280px;
+      margin-top: 1rem;
+    }
+
+    .app__header1-text {
+      font-size: 1.2rem;
+      line-height: 1.5;
+      text-align: center;
+    }
+
+    // Add more class adjustments here if needed
+  }
+}
+
+/* 🔴 ( 📱 BlackBerry Z10 - 384 x 640 & 📱 HTC One / EVO LTE / Z30 - 360 x 640 ) 🔴 */
+@media screen and (min-width: 22.5em) and (max-width: 24em) and (min-height: 40em) and (max-height: 40.25em) {
+  body {
+    background-color: crimson !important;
+    border: 0.3125rem solid crimson !important;
+  }
+
+ .app__header1 {
+    padding: 1.5rem 1rem;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+
+    .app__header1-img {
+      max-width: 280px;
+      margin-top: 1rem;
+    }
+
+body .app__wrapper1_info1 {
+    margin-top: 7rem !important;
+    z-index: 2 !important;
+    width: 100% !important;
+    text-align: center !important;
+  }
+
+  .delivery-title {
+    margin-top: 0rem !important;
+    margin-left: -1rem;
+    margin-bottom: -0.5rem;
+    font-size: 7.2vw;
+    line-height: 1.2;
+    text-align: center;
+  }
+
+  /* Trader Joe's */
+  .headtext__cormorant8 {
+    // font-family: var(--font-base);
+    color: var(--color-golden);
+    font-size: 2.225rem;
+    line-height: 5.2rem;
+    text-align: center !important;
+    margin-top: -0.6rem;
+    margin-bottom: -1rem;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+    // Add more class adjustments here if needed
+  }
+}
+
+
+/* ===========================================================
+   📱 SAMSUNG DEVICE MEDIA QUERIES
+   =========================================================== */
+
+/* Add your Samsung-specific queries below this block comment */

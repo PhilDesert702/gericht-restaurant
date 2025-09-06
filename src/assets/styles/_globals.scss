@@ -1,0 +1,14 @@
+@import './variables';
+
+// Global styles like resets, body, fonts
+@use './variables' as *;
+
+html, body {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: $primary-font;
+  // any other global styles...
+}
+  

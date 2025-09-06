@@ -1,0 +1,381 @@
+/* 🖥️ Scss NavBar layout Desktop (Screen Width Range ≥ 768px) 🖥️ */
+
+.app__navbar {
+  /* main Navbar with logo included */
+  position: fixed; 
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 95px; /* Set the height of the navbar */
+  transition: top 0.3s ease-in-out;
+  background: var(--color-black);
+  display: flex;
+  justify-content: space-between; /* 👈 IMPORTANT: put spacing between logo and login ✅ */
+  align-items: center; /* ✅ */
+  padding: 1rem 7rem; /* Adds padding for better spacing */
+  z-index: 1000; /* Ensure it's on top of other elements */
+}
+
+/* Extra padding to prevent navbar overlap with main content */
+.main-content {
+  padding-top: 80px;
+}
+
+/* 👇 Override .app__navbar when it's hidden */
+.navbar-hidden {
+  top: -100px;
+  transition: top 0.3s;
+}
+
+/* Show navbar when scrolling up */
+.navbar-visible {
+  top: 0;
+  transition: top 0.3s;
+}
+
+/* Navbar logo container */
+.app__navbar-logo {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+/* Logo Desert => delivery.Lv */
+.app__navbar-logo img {
+  height: 170px; /* Reduce logo size for better fit */
+  width: auto;
+  margin-left: 70px;
+  margin-top: 15px;
+}
+
+/* Navbar links */
+.app__navbar-links {
+  flex: 1;
+  justify-content: center; /* Moves navbar to the left */
+  align-items: center;
+  list-style: none; /* Removes bullet points */
+  display: flex; /* Aligns items in a row */
+  gap: 1rem; // ⬅️ Adds horizontal space between each link
+  margin-left: -5rem; /* Push links away from logo */
+}
+
+/* The Pointer's Hand */
+.app__navbar-links li {
+  margin: 0 0.6rem;
+  cursor: pointer;
+}
+
+.app__navbar-links li a {
+  color: white;
+  text-decoration: none;
+  font-size: 23px;
+  transition: color 0.3s ease-in-out;
+}
+
+/* Changing Color NavBar */
+.app__navbar-links li a:hover {
+  color: var(--color-golden);
+}
+
+/* Login/Register */
+ .app__navbar-login {
+  justify-content: flex-end;
+  align-items: center;
+  gap: 1rem;
+  text-decoration: none;
+  font-size: 16px;
+  padding: 5px 15px !important;
+  border-radius: 5px;
+  transition: all 0.3s ease-in-out;
+  transform: translateX(-30px); // Use negative value to move left
+}
+
+.app__navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 4rem; // Increase the space between the two
+}
+
+/* Golden Underline Login */
+.app__navbar-login a {
+  color: white;
+  text-decoration: none;
+  font-size: 23px;
+  display: flex;
+  align-items: center;
+}
+
+@media screen and (min-width: 482px) {
+  .login-icon {
+  font-size: 22px; // or adjust to match your design
+  vertical-align: middle;
+  margin-right: -2px!important;
+}
+}
+
+.login-label,
+.register-label {
+  margin: 0;
+  padding: 0 0.2rem;
+}
+
+  body .login-slash {
+    padding: 0rem 0rem !important;
+    font-size: 20px;
+  }
+
+/* Changing Color Login */
+.app__navbar-login a:hover {
+  color: var(--color-golden);
+}
+
+.app__navbar-login-links {
+  list-style: none; /* ✅ Removes bullet points */
+  display: flex; /* ✅ Aligns items in a row */
+  gap: 30px!important; /* ✅ Adds spacing between "Login/Register & Calculator" */
+  padding: 0 ;
+  margin-top: 0;
+}
+
+/* Default: hide hamburger menu when it's in desktop mode */
+.app__navbar-smallscreen {
+  display: none;
+}
+
+/* Desktop: hide hamburger menu navbar */
+@media screen and (min-width: 768px) {
+  .app__navbar-smallscreen {
+    display: none !important;
+  }
+}
+
+
+/* 🟢///////////🟢 Here starting the MEDIA SCREENS 🟢//////////////🟢 */
+/* ===========================================================
+   📱      Standart LAPTOP (Max-width: 1366px)     📱
+   =========================================================== */
+@media screen and (min-width: 1280px) and (max-width: 1366px) {
+
+.app__navbar-links {
+  justify-content: flex-start !important;  // ⬅️ Force the navbar links to the left
+  margin-left: -1rem !important;               // ⬅️ Remove negative offset
+  padding-left: -2rem !important;           // ⬅️ Optional spacing from left edge
+  gap: 1rem !important;                    // ⬅️ Keep spacing between links
+  // outline: 2px solid red;
+}
+
+/* Login/Register */
+ .app__navbar-login {
+  justify-content: flex-end;
+  align-items: center;
+  gap: 1rem;
+  text-decoration: none;
+  font-size: 16px;
+  padding: 5px 15px !important;
+  border-radius: 5px;
+  transition: all 0.3s ease-in-out;
+  margin-top: 1.9rem;
+  transform: translateX(25px); // Use negative value to move left
+}
+
+ .app__navbar-logo img {
+    width: 300px;
+    margin-left: -110px;
+  }
+
+  .app__navbar-smallscreen {
+    display: flex;
+    width: 50%; // Take full width to push items to the left
+    height: auto;
+    margin-right: 0;
+    justify-content: flex-start; // Align contents to the left
+    padding-left: 2rem; // Optional: Adds spacing from the edge
+  }
+
+  .app__navbar-smallscreen_links {
+    display: flex;
+    flex-direction: row; // Horizontal alignment
+    justify-content: flex-start;
+    align-items: center;
+    gap: 2rem; // Adds space between links
+    padding: 0;
+   margin: 0 !important;
+  text-align: left !important; margin: 0;
+  }
+
+  .app__navbar-smallscreen_links li {
+    margin: 0;
+    color: var(--color-white);
+    list-style: none;
+  }
+
+  .app__navbar-smallscreen_links li:hover {
+    color: var(--color-golden);
+  }
+}
+
+
+
+
+
+/* ===========================================================
+   📱      MOBILE SPECIFIC (Max-width: 480px)     📱
+   =========================================================== */
+
+  /* This is what makes the nice overlay appear in small screens */
+  // position: fixed;
+
+ @media screen and (max-width: 480px) {
+  .app__navbar-smallscreen {
+    display: flex;
+    width: 50px;
+    height: auto;
+    vertical-align: middle;
+    margin-right: 25px;
+  }
+
+  /* Overlay container - fixed to cover screen */
+  .app__navbar-smallscreen_overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: var(--color-black);
+    transition: 0.5s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* center horizontally */
+    z-index: 2000;
+    padding-top: 5rem; /* space from top for close button */
+  }
+
+  .app__navbar-smallscreen_overlay .overlay__close {
+    font-size: 47px;
+    color: var(--color-golden);
+    cursor: pointer;
+    position: absolute;
+    top: 38px;
+    right: 50px;
+  }
+
+  /* Links list in overlay - moved up */
+  .app__navbar-smallscreen_links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  position: absolute;
+  top: 6rem; /* adjust this number to move up/down */
+  left: 0;
+  right: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 100%;
+  align-items: center;
+}
+
+
+  .app__navbar-smallscreen_links li {
+    margin: 0;
+    cursor: pointer;
+    color: var(--color-golden);
+    font-size: 1.6rem;
+    font-family: var(--font-base);
+    text-align: center;
+  }
+
+  .app__navbar-smallscreen_links li:hover {
+    color: var(--color-white);
+  }
+
+  /* Special spacing for Login/Register in overlay */
+  .app__navbar-smallscreen_links .login-register-item {
+    margin-top: 2.5rem!important;
+  }
+
+  /* Login/Register block in nav bar (hidden in overlay) */
+  .app__navbar-login {
+    display: flex;
+    justify-content: flex-start;
+  }
+
+  .app__navbar-login-links {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .login-register-item {
+    position: relative !important;
+    left: -10px !important;
+  }
+
+  .login-register-item a {
+    font-size: 1.5rem;
+    color: white;
+    text-decoration: none;
+  }
+
+  .login-register-item a:hover {
+    color: var(--color-golden);
+    text-decoration: underline;
+  }
+
+  /* Calculator link in overlay */
+.calculator-link {
+  position: relative;
+  top: 3.5rem;
+  align-self: flex-end;
+}
+
+.calculator-link a {
+  // display: none;
+  text-align: right;
+  padding-right: 2.8rem;
+  font-size: 1.5rem;
+}
+.calculator-icon {
+  display: inline-block;
+  position: relative;
+  left: -3px; /* Adjust how far left you want */
+  margin-right: -0.1rem; /* Space between icon and text */
+}
+ }
+
+/* 📱 iPhone 14 Pro Max and other small screens */
+@media screen and (max-width: 430px) {
+  .app__navbar {
+    position: fixed;
+    padding: 1rem;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--color-black);
+  }
+
+  .app__navbar-logo img {
+    width: 300px;
+    margin-left: -50px;
+  }
+
+  .app__navbar-login {
+    display: none;
+  }
+
+  body .menu-icon {
+    margin-top: 5px !important;
+    margin-left: -0.5rem !important;
+    width: 60px !important;
+    height: auto;
+    vertical-align: middle;
+  }
+
+  .app__navbar-links {
+    display: none;
+  }
+}

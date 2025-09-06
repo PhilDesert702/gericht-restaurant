@@ -1,0 +1,618 @@
+
+/* 🖥️ AboutUs layout 🖥️ */
+
+.app__aboutus {
+  padding-top: 5rem !important; /*EXTEND or REDUCE space between the white line and the last element of the "BELOW section"*/
+  margin-top: 14rem !important; /*TOP ⚪WHITE LINE that separate each section. Create space between this section and the element above it.*/
+  padding-bottom: 1rem !important; /*EXTEND or REDUCE space between the white line and the last elemEnt of the ABOVE section*/
+  margin-bottom: -1rem !important; /*BOTTTOM ⚪WHITE LINE that separate each section. Override the bottom padding */
+  background: var(--color-black);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-start;
+  height: auto; /* Allow the height to adjust based on content */
+  min-height: 100vh; /* Ensure it takes at least the full viewport height */
+  overflow: visible; /* Ensure everything is visible */
+  
+        /* 🔥 Add these two lines for separation borders */
+  // border-top: 1px solid var(--color-golden);
+  // border-bottom: 1px solid var(--color-golden);
+}
+
+/* Overlay background image */
+.app__aboutus-overlay {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+/* The Overlay is the nice Menu you see when you pass into a small screen mode*/
+.app__aboutus-overlay img {
+  width: 100%;
+  height: auto;
+  max-height: 415px;
+  object-fit: cover;
+}
+
+/* AboutUs */
+.app__aboutus-title { /*NOTE: 'About Us & DeserDelivery' Move in block together */
+  margin-bottom: 15rem;
+  margin-top: -40rem;
+  font-family: var(--font-base);
+  font-weight: 600;
+  color: var(--color-white);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center; /* This centers the text */
+}
+
+.title-with-icon1 {
+  display: inline-flex;
+  align-items: center;
+}
+
+/*Increase the 👑 Crown size*/
+.menu-icon1 {
+  width: 26px !important;
+  height: auto;
+  vertical-align: middle;
+  margin-left: -26px; /* Adds space between text and image */
+  position: relative;
+  top: -16px!important; /* move it down slightly */
+}
+
+/* DesertDelivery.Lv Text */
+.headtext__cormorant2 { /**/
+  font-family: var(--font-base);
+  color: var(--color-golden);
+  font-size: 54px;
+  line-height: 70px;
+  letter-spacing: 0.04em;
+  text-transform: capitalize;
+
+  text-align: center;
+  width: 100%; /* Ensure full width for responsiveness */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center; /* Optional: center horizontally */
+  flex-wrap: wrap; /* Allows wrapping on small screens */
+  gap: 0.5rem; /* Optional: clean spacing */
+   margin-top: -1rem; /* Set the space between the title and the Spoon */
+  margin-bottom: -8rem; /* Add spacing below */
+}
+
+/*  SPOON Size */
+// .app__aboutus-title img {
+//   width: 75px;
+//   height: auto;
+//   margin-top: 2rem;
+//   margin-bottom: 2.5rem;
+//   box-shadow: none; /* Remove box-shadow from the spoon image */
+// }
+
+/* NOTE: to set "My Services & My History" size you must go in "App.scss" and find ".headtext__cormorant" */
+
+
+.headtext__cormorant_AboutUs {
+  font-family: var(--font-base);
+        color: var(--color-golden);
+        font-size: 1.59rem !important;
+        line-height: 60px;
+        letter-spacing: 0.04em;
+        text-transform: capitalize;
+        margin-left: 10px;
+        margin-bottom: -6px;
+}
+
+/* Spoon of "My Services & My History"*/
+  .spoon4__img {
+    width: 48px;
+    margin-top: -24px;
+    margin-left: 12px;
+    margin-bottom: 15px;
+  }
+
+/* AboutUs - Text Content Style */
+.p__opensans10 {
+  font-size: 21.1px!important;
+  font-family: var(--font-base);
+  color: #AAAAAA; 
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  line-height: 1.5; /* ⬅️⬅️ Adjust this value for more space between lines */
+  text-align: left; // Align text to the left edge inside the container
+  width: 100%;
+  max-width: 95vw;
+  padding: 0 0.5rem; /* Optional: to prevent touching screen edges */
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+
+//  .p__opensans6 {
+//   font-family: var(--font-base);
+//   color: var(--color-white);
+//   font-weight: 400;
+//   letter-spacing: 0.04em;
+//   line-height: 38px;
+//   font-size:21.1px !important; 
+// }  
+
+/* DesertDelivery.Lv BUTTONS */
+.custom__button_aboutus1 {
+  margin-top: 0px;
+  display: block; /* display:  block; Make it a block-level element */
+  padding: 0.5rem 2.5rem;
+
+  align-items: center;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+
+   background: linear-gradient(
+    to right,
+    #dcca87 0%,
+    rgb(255, 68, 0) 50%,
+    #dcca87 90%
+  );
+  color: black;
+  font-family: var(--font-base); /*font-family:'Times New Roman', serif;*/
+  font-weight: bold !important;
+  letter-spacing: 0.04em;
+  line-height: 28px;
+  font-size: 18px;
+
+  transition: background 0.3s ease;
+  align-self: flex-start; /* Ensures it aligns left if in flex container */
+}
+/* 🏜️ Desert-themed gradient on hover */
+.custom__button_aboutus1:hover {
+  background: linear-gradient(
+    to right,
+    #dcca87 0%,
+    rgb(255, 68, 0) 50%,
+    #dcca87 90%
+  );
+  color: black;
+}
+
+ .custom__button_aboutus2 {
+  margin-top: 15px!important;
+  display: block; /* display:  block; Make it a block-level element */
+  padding: 0.5rem 2.5rem;
+
+  align-items: center;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+
+    background: linear-gradient(
+    to right,
+    #dcca87 0%,
+    rgb(255, 68, 0) 50%,
+    #dcca87 90%
+  );
+  color: black;
+  // background-color: var(--color-crimson);
+  // color: var(--color-black);
+  font-family: var(--font-base); /*font-family:'Times New Roman', serif;*/
+  font-weight: bold !important;
+  letter-spacing: 0.04em;
+  line-height: 28px;
+  font-size: 18px;
+
+  transition: background 0.3s ease;
+  align-self: flex-start; /* Ensures it aligns left if in flex container */
+}
+/* 🏜️ Desert-themed gradient on hover */
+.custom__button_aboutus2:hover {
+  background: linear-gradient(
+    to right,
+    #dcca87 0%,
+    rgb(255, 68, 0) 50%,
+    #dcca87 90%
+  );
+  color: black;
+}
+
+/*⬅️ About Us Content ⬅️*/
+.app__aboutus-content {
+  margin-top: 1rem; /*⬅️ Set the space between the title and the content*/
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  max-width: 1200px;
+  gap: 1rem;
+  z-index: 2;
+}
+
+.app__aboutus-content_services {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  flex-direction: column;
+
+  text-align: right;
+}
+
+.app__aboutus-content_history {
+  flex: 1;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  flex-direction: column;
+
+  text-align: left;
+}
+
+/* Left & Right Sections */
+.app__aboutus-content_services,
+.app__aboutus-content_history {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  align-items: flex-start;
+  padding: 3rem;
+  margin-top: 0; /* Remove the negative margin */
+}
+
+/* Centered Image */
+.app__aboutus-content_sunset {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 3.5rem;
+}
+
+body .app__aboutus-content_sunset img {
+  width: 150%; /* Ensure responsiveness */
+  max-width: 700px; /* Large screen limit */
+  height: auto;
+  border-radius: 20px;
+  box-shadow: -14px -15px 20px 9px rgba(220, 135, 135, 0.749);
+  margin-top: 50px;
+  margin-bottom: 20px;
+  display: flex; /* Make the image a flex element */
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+/* ===========================================================
+   📱      Standart LAPTOP (Max-width: 1366px)     📱
+   =========================================================== */
+@media screen and (min-width: 1280px) and (max-width: 1366px) {
+body .app__aboutus {
+    margin-top: 0rem!important ; /*⚪It's the thickness TOP LINE that separates each section*/
+    padding-top: 0rem !important;
+    padding-bottom: 0rem !important;
+    margin-bottom: 3.40rem !important; /*⚪It's the thickness BOTTOM LINE that separates each section.*/
+    background: var(--color-black);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    min-height: 100vh;
+    overflow: visible;
+}
+}
+
+
+
+
+
+/* 🟢//////////🟢 Here starting the MEDIA SCREENS 🟢//////////🟢 */
+
+/* ===========================================================
+   📱 UNIVERSAL MOBILE STYLES (Max-width: 480px) 📱
+   =========================================================== */
+  
+/* For Tablets & Medium Screens */
+/* @media screen and (max-width: 900px) {
+  .app__aboutus-content {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+  }
+
+  .app__aboutus-content_services,
+  .app__aboutus-content_history {
+    text-align: center;
+    align-items: center;
+    padding: 1rem 0;
+  }
+
+  .app__aboutus-content_sunset img {
+    max-width: 500px; /* Adjusts for medium screens */
+/*}
+} */
+
+/* ===========================================================
+   📱      MOBILE SPECIFIC (Max-width: 480px)     📱
+   =========================================================== */
+@media screen and (min-width: 320px) and (max-width: 480px) {
+
+  body .app__aboutus {
+    margin-top: 0rem!important ; /*⚪It's the thickness TOP LINE that separates each section*/
+    padding-top: 24rem !important;
+    padding-bottom: 0rem !important;
+    margin-bottom: 3.40rem !important; /*⚪It's the thickness BOTTOM LINE that separates each section.*/
+    background: var(--color-black);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    min-height: 100vh;
+    overflow: visible;
+
+    /* 🔥 Add these two lines for separation borders */
+  // border-top: 1px solid var(--color-golden);
+  border-bottom: 1px solid var(--color-golden);
+}
+
+  .app__aboutus-overlay {
+    position: relative;
+    width: 100%;
+    height: auto;
+    background: none;
+    padding: 2rem 0;
+    z-index: 2;
+  }
+
+  /* About Us*/
+  .app__aboutus-title {
+    font-size: 1.6rem;
+    margin-top: -18rem;
+    margin-bottom: 3.5rem;
+    font-family: var(--font-base);
+    font-weight: 600;
+    color: var(--color-white);
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+/*  Set Crown  */
+  .app__aboutus-title img {
+    width: 70px;
+    height: auto;
+    margin-top: 0;
+    margin-bottom: 1rem;
+  }
+
+ /* Spoon under the "With" */
+  body .spoon__img {
+    width: 48px!important;
+    margin-top: 4.8rem;
+    margin-left: -10px!important;
+  }
+
+  .p__opensans1 {
+    font-size: 22px !important;
+    line-height: 1.5;
+    color: var(--color-white);
+    font-family: var(--font-base);
+    font-weight: 400;
+    margin-top: -30px;
+  }
+
+  /* NOTE: to set "My Services & My History" size you must go in "App.scss" and find ".headtext__cormorant" */
+
+  /* DesertDelivery.Lv 'TITLE' */
+  body .headtext__cormorant2 {
+  font-family: var(--font-base);
+  color: var(--color-golden);
+  font-size: 20px; /*SET THE SIZE*/
+  line-height: 70px;
+  letter-spacing: 0.04em;
+  text-transform: capitalize;
+  margin-top:-2rem; /* Set the space between the title and the Spoon */
+  margin-left: -13px;
+  margin-bottom: 2rem; /* Add spacing below */
+  
+  text-align: center;
+  width: 100%; /* Ensure full width for responsiveness */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center; /* Optional: center horizontally */
+  flex-wrap: wrap; /* Allows wrapping on small screens */
+  gap: 0.5rem; /* Optional: clean spacing */
+}
+
+  /* Desert Delivery.Lv */
+.title-with-icon1 {
+  display: inline-flex;
+  align-items: center;
+}
+
+/* 👑 Crown Emoji*/
+ .menu-icon1 {
+    width: 4vw !important;
+     height: auto;
+    top: -1.5px !important; /* move it down slightly */
+    vertical-align: middle;
+    position: relative;
+    margin-left: -13px; /* Adds space between text and image */
+  }
+
+  .lv-text {
+    display: inline-block;
+    position: relative;
+  }
+
+  /* 'My Services' Title*/
+    body .headtext__cormorant_AboutUs {
+        font-family: var(--font-base);
+        color: var(--color-golden);
+        font-size: 1.59rem !important;
+        line-height: 60px;
+        letter-spacing: 0.04em;
+        text-transform: capitalize;
+        margin-left: -20px;
+        margin-bottom: -6px;
+}
+
+ /* Spoon under "My Services & My History"*/
+  .spoon4__img {
+    width: 45px;
+    margin-top: -90px;
+    margin-left: -9px;
+    margin-bottom: 5px;
+  }
+
+  .app__aboutus-content {
+    flex-direction: column;
+    align-items: center;
+    gap: 2.5rem;
+    margin-top: -5rem;
+    z-index: 2;
+  }
+
+   body .app__aboutus-content_services {
+    line-height: 83.2px;
+    letter-spacing: 0.04em;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+/* Text content "My Services" */
+  body .p__opensans {
+  font-size: 21px !important;
+  color: var(--color-white);
+  font-family: var(--font-base);
+  line-height: 28px;
+  letter-spacing: 0.04em;
+  margin-top: 1px !important;
+  margin-bottom: -85px !important;
+
+  width: 100%;
+  max-width: 95vw;
+  padding: 0 1rem; /* Optional: to prevent touching screen edges */
+  box-sizing: border-box;
+  text-align: center;
+}
+
+ .custom__button_aboutus1 {
+  padding: 0.5rem 1.5rem;
+  border-radius: 5px;
+    margin-top: -3.5rem;
+    margin-bottom: 2rem;
+    align-self: center;
+  }
+  /* 🏜️ Desert-themed gradient on hover */
+.custom__button_aboutus1:hover {
+  background: linear-gradient(
+    to right,
+    #dcca87 0%,
+    rgb(255, 68, 0) 50%,
+    #dcca87 90%
+  );
+  color: black;
+}
+
+/* Centered Image */
+.app__aboutus-content_sunset {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 3.5rem;
+}
+
+body .app__aboutus-content_sunset img {
+  width: 100%; /* Ensure responsiveness */
+  max-width: 244px!important; /* Large screen limit */
+  height: auto;
+  border-radius: 20px;
+  box-shadow: -14px -15px 20px 9px rgba(220, 135, 135, 0.749);
+  margin-top: 30px;
+  margin-bottom: 20px;
+  display: flex; /* Make the image a flex element */
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+  /* 'My History' Title*/
+    body .headtext__cormorant_AboutUs {
+        font-family: var(--font-base);
+        color: var(--color-golden);
+        font-size: 1.59rem !important;
+        line-height: 60px;
+        letter-spacing: 0.04em;
+        text-transform: capitalize;
+          margin-left: -20px!important;
+        margin-bottom: -6px;
+}
+
+ body .app__aboutus-content_history {
+ line-height: 83.2px;
+    letter-spacing: 0.04em;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .app__aboutus-content_services,
+  .app__aboutus-content_history,
+  .app__aboutus-content_sunset {
+    width: 100%;
+    /* padding: 1.5rem; */
+    margin-top: -9rem;
+    text-align: center;
+  }
+
+  .custom__button_aboutus2 {
+  margin-top: 30px!important;
+  background-color: var(--color-crimson);
+  color: var(--color-black);
+  font-family: var(--font-base);
+  font-weight: 700;
+  font-weight: bold;
+  letter-spacing: 0.04em;
+  line-height: 28px;
+  font-size: 18px;
+  padding: 0.5rem 1.5rem;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  align-self: center;
+  margin-top: 2rem;
+  margin-bottom: 0;
+  }
+}
+
+//   body .headtext__cormorant3 {
+//   font-family: var(--font-base);
+//   color: var(--color-golden);
+//   font-size: 30px;
+//   line-height: 83.2px;
+//   letter-spacing: 0.04em;
+//   text-transform: capitalize;
+// }
+

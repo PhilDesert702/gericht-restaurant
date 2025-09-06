@@ -1,0 +1,244 @@
+.app__newsletter {
+    position: relative;
+    z-index:2; /* Makes sure it's not hidden behind anything */
+    margin-top: -2.5rem; /*⚪WHITE LINE -- Set the space between the NewsLetter setting & the Night Map image */
+    padding: 1.6rem 5rem; /* 🔵SET THE NewsLetter SIZE SETTING 🔵*/
+    padding-bottom: 3rem!important; /*EXTEND or REDUCE space between the white line and the last elemEnt of the ABOVE section*/
+    margin-bottom: 0!important; /* It's the BOTTTOM ⚪WHITE LINE that separate each section. Override the bottom padding */
+    background: var(--color-black);
+    border: 0px solid #DCCA87;
+    border-radius: 20px 20px 20px 20px;  /* Ensures that each angle is rounded */
+    box-shadow: 0px 0px 20px 4px #DCCA87 !important;  /* Making the Shadow effect */  
+}
+
+.app__newsletter-heading {
+    display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center; /* This centers the text Newsletter (above the spoon)*/
+}
+
+.app__newsletter-input {
+    flex-direction: row;
+    margin-top: 2rem;
+}
+
+.app__newsletter-input input {
+    width: 620px;
+    border: 1px solid var(--color-golden);
+    border-radius: 5px;
+    font-size: 1rem;
+    font-family: var(--font-base);
+    color: var(--color-white);
+    margin-top: -2rem;
+    margin-bottom: 2rem;
+    margin-right: 2rem;
+    padding: 0.75rem 1rem;
+    background: var(--color-black);
+}
+
+.custom__button7 {
+    /* Subscribe */
+    background-color: var(--color-crimson);
+    color: var(--color-black);
+    font-family: var(--font-base);
+    font-weight: 700;
+    font-weight: bold;
+    letter-spacing: 0.04em;
+    line-height: 28px;
+    font-size: 18px;
+    margin-top: -1rem;
+    margin-bottom: 1rem;
+    margin-left: 4px;
+    padding: 0.5rem 1.5rem;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+  }
+  /* 🏜️ Desert-themed gradient on hover */
+.custom__button7:hover{
+    background: linear-gradient(to right, #dcca87 0%, #dcca87 90%);
+    color: black;
+  }
+
+.app__newsletter-input button {
+    width: max-content;
+}
+
+/* Thank you for subscribing! */
+.app__newsletter-message {
+    margin-top: -1.7rem;
+    margin-bottom: 2rem;
+    font-size: 1.25rem;
+    color: #DCCA87;
+}
+
+
+
+/*🟢/////////🟢  MEDIA SCREENS  🟢//////////🟢*/
+
+
+@media screen and (min-width: 2000px) {
+    .app__newsletter-input input {
+        font-size: 2rem;
+    }
+}
+
+@media screen and (max-width: 990px) {
+    .app__newsletter-input {
+        flex-direction: column;
+        width: 100%;
+    }
+}
+    .app__newsletter-input input {
+        margin: 0 0 2rem 0;
+        width: 100%;
+    }
+
+
+
+/* Setting of NewsLetter */
+@media screen and (max-width: 480px) {
+  .app__newsletter {
+    margin-top: 0; /* TOP ⚪WHITE LINE that separate each section*/
+    padding-top: 5rem!important; /* Move up or down the text */
+    margin-bottom: 0.5rem!important; /* BOTTTOM ⚪WHITE LINE that separate each section. Override the bottom padding */
+      padding: 3rem 3rem!important; /* Measures of the newsLetter setting*/
+    min-height: auto;
+    border-radius: 15px;
+  }
+
+  .app__newsletter-heading .headtext__cormorant { /* Associated */
+    text-align: center;
+    padding: 1.5rem 0.15rem;
+font-family: var(--font-base);
+  color: var(--color-golden);
+  font-size: 1.580rem!important; // <-- reduce
+  line-height: 50px;          // <-- optionally reduce line height
+  letter-spacing: 0.04em;
+  text-transform: capitalize;
+  }
+
+//   body .headtext__cormorant {
+//   font-family: var(--font-base);
+//   color: var(--color-golden);
+//   font-size: 1.580rem!important; // <-- reduce
+//   line-height: 60px;          // <-- optionally reduce line height
+//   letter-spacing: 0.04em;
+//   text-transform: capitalize;
+//   margin-bottom: -6px;
+// }
+
+/* Spoon under "Newsletter */
+  // .spoon7__img {
+  //   width: 50px;
+  //   margin-top: 0.5rem;
+  // }
+
+   /* Subscribe to Our Letter */
+  .headtext__cormorant {
+    font-size: 6vw;
+    line-height: 48px;
+    margin-top: 0rem;
+  }
+
+  /* And never miss the latest update! */
+.app__newsletter .p__opensans {
+    font-family: var(--font-base);
+    color: var(--color-white);
+    font-weight: 400;
+    letter-spacing: 0.04em;
+ 
+    font-size: 15.1px !important;
+    line-height: 1.5;
+}
+
+/* it's where the client add its email */
+  .app__newsletter-input {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  /* it's where the client add its email */
+  .app__newsletter-input input {
+    width: 100%;
+    margin-top: 4rem!important;
+    margin-bottom: 1rem;
+    margin: 1rem 0;
+    font-size: 0.9rem;
+    padding: 0.6rem 1rem;
+  }
+
+ .custom__button7 {
+    /* Subscribe */
+    background-color: var(--color-crimson);
+    color: var(--color-black);
+    font-family: var(--font-base);
+    font-weight: 700;
+    font-weight: bold;
+    letter-spacing: 0.04em;
+    line-height: 28px;
+    font-size: 18px;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    margin-left: 4px;
+    padding: 0.3rem 1.6rem;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+  }
+  /* 🏜️ Desert-themed gradient on hover */
+.custom__button7:hover{
+    background: linear-gradient(to right, #dcca87 0%, #dcca87 90%);
+    color: black;
+  }
+
+  /* greatful message appearing adter the client added its email */
+  .app__newsletter-message {
+    font-size: 1rem;
+    text-align: center;
+    margin-top: 0;
+  }
+}
+
+
+
+
+/* 🟡 📱 iPhone 12 Pro 🟡 */
+// @media screen and (max-width: 650px) {
+//     .app__newsletter {
+//         padding: 2rem 0;
+//         border: none;
+//     }
+// }
+
+// /* 🟢 📱 iPhone 14 Pro Max 🟢 */
+// @media screen and (max-width: 430px) {
+//     .app__newsletter {
+//         margin-bottom: 0rem!important; /* It's the BOTTTOM ⚪WHITE LINE that separate each section. Override the bottom padding */
+//         position: relative;
+//         z-index:2; /* Makes sure it's not hidden behind anything */
+//         margin-top: 20.5rem; /* Set the space between Night Map image & the NewsLetter setting  */
+//         padding: 1.7rem 4rem; /* 🔵SET THE SIZE SETTING 🔵*/
+//         background: var(--color-black);
+//         border: 0px solid #DCCA87;
+//         border-radius: 20px 20px 20px 20px;  /* Ensures that each angle is rounded */
+//         box-shadow: 0px 0px 20px 4px #DCCA87 !important;  /* Making the Shadow effect */  
+//     }
+//     /* Thank you for subscribing! */
+//    .app__newsletter-message {
+//     margin-top: 1rem;
+//     font-size: 1.25rem;
+//     color: #DCCA87;
+// }
+// }
+
+// /* Tablet Mini */
+// @media screen and (max-width: 300px) {
+//     .app__newsletter-heading h1 {
+//         font-size: 32px;
+//         line-height: 50px;
+//     }
+// }

@@ -1,0 +1,17 @@
+@import './variables';
+
+// colors.scss. COLOR MAPPING responsive, logic, making your code more modular and easier to maintain.
+$device-colors: (
+  "Galaxy-Z-Fold-5": rgb(8, 250, 234),
+  "Galaxy-S8": violet,
+  "Galaxy-S20-Ultra": white,
+  "iPhone-SE": rgb(25, 33, 196),
+  "iPhone-3GS":rgb(25, 33, 196),
+  "iPhone-5":rgb(220, 20,60),
+  "iPhone-6-Plus": rgb(9, 155, 251, 0.91),
+  "iPhone-12": rgb(255, 242, 0),
+  "iPhone-XS-Max": rgba(251, 90, 9, 0.91),
+  "iPhone-14-ProMax": rgb(0, 255, 42),
+  "iPhone-5": red,
+  "BlackBerry-Z10": red,
+);

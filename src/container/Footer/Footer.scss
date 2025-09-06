@@ -1,0 +1,492 @@
+
+/* 🖥️ Footer layout 🖥️ */
+
+@media screen and (min-width: 1025px) {
+.app__footer {
+    width: 100%;
+    z-index: 1;
+    padding-top: 13rem !important;
+    padding-bottom: 2rem !important;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    background: var(--color-black);
+    margin-top: -28rem; /* Set the space between "NewsLetter & FindUs" */
+}
+}
+
+
+   /*Text of "Spring Valley.."*/
+ .app__footer-links {
+  width: 100%;
+display: flex;
+justify-content: space-between;
+margin-top: -3rem;
+padding: 0 15rem;
+outline: none;
+border: none;   
+
+   /*Text of "Spring Valley.."*/
+  .app__footer-links_contact {
+    .p__opensans {
+      font-size: 20px !important;
+      color: #CCCCCC;
+      text-align: left;
+      margin-top: 0.3rem;
+      margin-left: 6.6rem!important; // 👈 shifts the text right
+      line-height: 1.8;
+      max-width: 300px;
+      width: 100%;
+    }
+  }
+}
+
+/*Text "The Best way.."*/
+@media screen and (min-width: 1025px) and (max-width: 1600px) {
+  body .app__footer-links_logo {
+    align-items: center;
+
+    .p__opensans {
+      font-size: 18px !important;
+      color: var(--color-golden);
+      text-align: center;
+      margin-left: -6rem !important; // shift only in desktop mode
+      margin-top: 0.5rem;
+      line-height: 1.8rem;
+      max-width: 300px;
+      width: 100%;
+    }
+  }
+}
+
+  body .spoon7__img {
+    width: 52px!important;
+    margin-top: 0.3rem!important;
+    margin-left: -0.4rem;
+    }
+
+.app__footer-links_contact,
+.app__footer-links_logo,
+.app__footer-links_delivery-areas {
+    flex: 0;
+    text-align: center;
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* Contact Us section */
+.app__footer-links_contact {
+    align-items: center;
+    margin-top: -7rem;
+}
+
+.app__footer-links_contact h1,
+.app__footer-links_contact p {
+    text-align: left;
+    width: 100%;
+    max-width: 300px;
+}
+
+/* Logo and Quote section */
+.app__footer-links_logo {
+    align-items: center;
+}
+
+.app__footer-links_logo h1,
+.app__footer-links_logo p {
+    text-align: center;
+    width: 100%;
+    max-width: 300px;
+      text-transform: none;
+}
+
+.app__footer-links_logo img:first-child {
+    width: 210px;
+    margin-bottom: 0.95rem;
+}
+
+
+/* DELIVERY AREAS  */
+@media screen and (min-width: 481px) {
+
+body .app__footer-links_delivery-areas .p__opensans {
+    text-align: center !important;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    font-family: var(--font-base);
+    font-size: 0.94rem!important;
+    color: #AAAAAA;
+    margin: 0.5rem -1 !important;
+} 
+
+/* General spacing for each Area */
+.app__footer-links_delivery-areas p {
+    margin: 10px 0; /* Increase vertical spacing */
+    line-height: 2;  /* Spacing within the line */
+  }
+
+  /* SPRING VALLEY */
+  .app__footer-links_delivery-areas p:not(:last-child) {
+    margin-bottom: -1rem; /* Add extra space only between the lines */
+  }
+
+/* Only give the middle one extra space above */
+/* SUMMERLIN */
+.app__footer-links_delivery-areas p:nth-child(2) {
+    margin-top: 0.2rem;
+  }
+
+/* Social icons */
+.app__footer-links_icons {
+    margin-top: 2.5rem!important;
+    margin-bottom: 1rem!important;
+}
+
+.app__footer-links_icons svg {
+    color: var(--color-white);
+    margin: 0.5rem;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.app__footer-links_icons svg:hover {
+    color: var(--color-golden);
+}
+
+/* Footer headers */
+body .app__footer-headtext {
+    font-family: var(--font-base);
+    color: var(--color-white);
+    font-weight: 400;
+    letter-spacing: 0.04em;
+    text-align: center;
+    text-transform: none;
+    line-height: 41.6px;
+    font-size: 32px;
+    // margin-top: -5rem!important;
+    margin-bottom: 1rem;
+}
+
+/* Copyright */
+@media screen and (min-width: 481px) {
+.footer__copyright {
+    margin-top: 1.8rem;
+    font-family: var(--font-base);
+    color: var(--color-white);
+    font-weight: 400;
+    letter-spacing: 0.04em;
+    line-height: 38px;
+    font-size: 31.1px !important; 
+}
+}
+}
+
+/* 🔧 Desktop footer alignment fix */
+@media screen and (min-width: 481px) {
+  .app__footer-links_contact,
+  .app__footer-links_logo,
+  .app__footer-links_delivery-areas {
+    margin-top: 0;   /* Reset previous offsets */
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start; /* Top-align content */
+    align-items: center;
+  }
+
+  .app__footer-links {
+    align-items: flex-start; /* Ensure all columns align to top */
+  }
+}
+
+
+/* 🟢//////////🟢 Here starting the MEDIA SCREENS 🟢//////////🟢 */
+
+
+/* Responsive styles */
+// @media screen and (min-width: 2000px) {
+//     .app__footer-headtext {
+//         font-size: 51px;
+//         line-height: 61.6px;
+//     }
+// }
+
+// @media screen and (max-width: 1150px) {
+//     .app__footer-links {
+//         align-items: center;
+//         flex-direction: column;
+//         padding: 0;
+//     }
+
+//     .app__footer-links_contact,
+//     .app__footer-links_logo,
+//     .app__footer-links_payments {
+//         margin: 3rem 10rem;
+//         width: 100%;
+//     }
+// }
+
+
+/* ===========================================================
+   📱      MOBILE SPECIFIC (Max-width: 480px)     📱
+   =========================================================== */
+
+@media screen and (max-width: 480px) {
+       .app__footer {
+     padding-top: 1rem !important; 
+    margin-top: 0; /* TOP ⚪WHITE LINE that separate each section - Set the space between "NewsLetter & FindUs" */
+    margin-bottom: 0.2rem; /* BOTTTOM ⚪WHITE LINE that separate each section. Override the bottom padding */
+    padding-bottom: 1rem !important;
+    width: 100%;
+    z-index: 1;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: column;
+    background: var(--color-black);
+  }
+
+/*Contact Us - Desert=> Delivery.Lv */
+    .app__footer-headtext {
+        font-size: 26px!important;
+        line-height: 61.6px;
+        text-transform: none;
+    }
+
+    .app__footer-links {
+      align-items: center;
+      flex-direction: column;
+      padding: 0;
+   }
+
+   /*Text of "Spring Valley.."*/
+ .app__footer-links {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 2.4rem;
+  padding: 1rem 0rem !important;
+  outline: none;
+  border: none;      
+
+   /*Text of "Spring Valley.."*/
+  .app__footer-links_contact {
+    .p__opensans {
+      font-size: 19px !important;
+      color: #CCCCCC;
+      text-align: left;
+      margin-top: 0;
+      margin-left: 1rem!important; // 👈 shifts the text right
+      line-height: 1.8;
+      max-width: 300px;
+      width: 100%;
+    }
+  }
+}
+
+.app__footer-links_contact h1,
+.app__footer-links_contact p {
+    margin-top: 0.4rem!important;
+    text-align: center;
+    width: 100%;
+    max-width: 300px;
+}
+}
+
+ /*Text "The Best way.."*/
+@media screen and (max-width: 480px) {
+  .app__footer-links_logo {
+    align-items: center;
+
+     /*Text "The Best way.."*/
+    .p__opensans {
+      font-size: 19px !important;
+      color: var(--color-golden);
+      text-align: left; // 👈 left-align the text
+      margin-left: 2.0rem!important;
+      margin-top: 0.4rem!important;
+      margin-bottom: 1.7rem!important;
+      padding: 0 3rem; //👈 remove horizontal padding
+      line-height: 1.8;
+      max-width: 300px;
+      width: 100%;
+    }
+      .spoon7__img {
+        width: 45px!important;
+        margin-top: -1.3rem !important;
+        margin-left: 0.45rem;
+    }
+  }
+}
+
+   .app__footer-links_contact,    
+   .app__footer-links_logo,
+   .app__footer-links_delivery-areas {
+     margin: -1rem 0rem;
+      width: 100%;
+}
+
+/* Footer header title "Purpose on every Route" */
+.app__footer-headtext {
+    font-family: var(--font-base);
+    color: var(--color-white);
+    font-weight: 400;
+    letter-spacing: 0.04em;
+    font-size: 22px!important;
+    line-height: 21.6px;
+    text-transform: capitalize;
+    margin-top: 145px!important; //move up/down "Purpose on every Route"
+    margin-bottom: 0rem!important;
+}
+
+.p__opensans {
+        font-family: var(--font-base);
+        color: var(--color-white);
+        font-weight: 400;
+        letter-spacing: 0.04em;
+        line-height: 28px;
+        font-size: 19px !important;
+        line-height: 1.5;
+    }
+
+  //Title "Delivery Areas"
+.app__footer-headtext_delivery-areas {
+  display: none;
+margin-top: 0rem!important;
+margin-bottom: 0.3rem!important;
+text-align: center; /* Center title text */
+}
+
+
+/* DELIVERY AREAS - Media Query view only */
+@media screen and (max-width: 480px) {
+.app__footer-links_delivery-areas {
+  margin-top: -21.4rem; /* ⬅️ Adjust  */
+  text-align: center !important;  /* Force center text */
+  width: 100%;                    /* Optional: full width inside the flex column */
+  display: none;
+  flex-direction: column;
+  align-items: center;        /* ✅ Center children horizontally */
+  justify-content: center;    /* ✅ Optional, for vertical centering in flex container */
+  text-align: center; /* ⬅️ Horizontally center text lines inside */
+  z-index: 2;
+  font-family: var(--font-base);
+  font-size: 0.70rem!important;
+  color: #AAAAAA;
+
+  margin: 0.5rem -1!important; /* Reduce top and bottom spacing */
+  line-height: 1.8;  /* Tighter line spacing */
+}
+}
+
+/* General spacing for each */
+.app__footer-links_delivery-areas p {
+  font-size: 14px !important;
+  margin: 5px 0 !important;
+  line-height: 1.6;
+  }
+
+  .app__footer-links_delivery-areas p:not(:last-child) {
+    margin-bottom: -1rem; /* Add extra space only between the lines */
+  }
+
+/* Only give the middle one extra space above */
+/* STRIKE */
+.app__footer-links_delivery-areas p:nth-child(2) {
+    margin-top: -1rem;
+  }
+
+/* Social icons */
+.app__footer-links_icons {
+  margin-top: 1.8rem;
+    margin-bottom: 1.5rem!important;
+}
+
+.app__footer-links_icons svg {
+    color: var(--color-white);
+    margin: 0.5rem;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.app__footer-links_icons svg:hover {
+    color: var(--color-golden);
+}
+
+/* Copyright */
+body .footer__copyright .p__opensans6 {
+  margin-top: -1rem;
+  font-weight: 400;
+  line-height: 28px;
+  font-size: 15.70px !important; /* use a readable size */
+}
+
+
+
+
+// /* 🟢 📱 iPhone 14 Pro Max 🟢 */
+@media screen and (min-width: 430px) and (max-height: 912px) {
+
+    body .app__footer {
+        width: 100%;
+        z-index: 1;
+        margin-top: -14.08rem!important; /*This is the TOP ⚪WHITE LINE that separate each section*/
+        padding-top: 10rem;
+        margin-bottom: 0rem!important; /* It's the BOTTTOM ⚪WHITE LINE that separate each section. Override the bottom padding */
+            padding-bottom: 10rem!important;
+    }
+
+    .app__footer-headtext {
+        font-size: 30px;
+        line-height: 1px;
+    
+    }
+}
+  
+.app__footer-links_contact h1, 
+.app__footer-links_contact p {
+    text-align: center;
+    width: 100%;
+    max-width: 300px;
+}
+
+    .app__footer-links_contact,
+    .app__footer-links_logo,
+    .app__footer-links_payments {
+        margin-top: -1.3rem!important;
+        margin: -0.9rem;
+        width: 100%;
+    }
+
+    
+
+
+
+
+// @media screen and (max-width: 350px) {
+//     .app__footer-links_logo img:first-child {
+//         width: 80%;
+//     }
+
+// .app__footer-headtext {
+//         font-size: 32px;
+//         line-height: 41.6px;
+//         margin-bottom: -2rem;
+// }
+
+// /* Copyright */
+//     .footer__copyright {
+//     margin-top: -0.8rem;
+//     font-family: var(--font-base);
+//     color: var(--color-white);
+//     font-weight: 400;
+//     letter-spacing: 0.04em;
+//     line-height: 38px;
+//     font-size:4px !important; 
+// }
+// }

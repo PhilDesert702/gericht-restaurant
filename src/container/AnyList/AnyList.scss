@@ -1,0 +1,474 @@
+/* 🖥️ AnyList layout 🖥️ */
+
+body .app__anylist {
+  padding-top: 5rem!important; /* EXTEND or REDUCE space between the white line and the last element of the "BELOW section"*/
+    margin-top: 0rem !important; /* This is the TOP ⚪WHITE LINE that separate each section*/
+    padding-bottom: 0rem !important; /*EXTEND or REDUCE space between the white line and the last element of the "ABOVE section"*/
+    margin-bottom: 0rem !important; /* It's the BOTTTOM ⚪WHITE LINE that separate each section. Override the bottom padding */
+  background: var(--color-black);
+  position: relative;
+  display: flex;
+  padding-top: 20rem !important;
+  padding-bottom: 2rem !important;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+  overflow: visible;
+
+        /* 🔥 Add these two lines for separation borders */
+  // border-top: 1px solid var(--color-golden);
+  // border-bottom: 1px solid var(--color-golden);
+}
+
+/* Useful Information - Title over the Spoon*/
+body .p__opensans1 {
+  font-family: var(--font-base);
+  color: var(--color-white);
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  line-height: 28px;
+  font-size:26px!important;
+  line-height: 1.5; /* ⬅️ Adjust this value for more space between lines */
+}
+
+/* Wrapper for Image */
+.app__wrapper1_img {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-left: -10rem;
+  position: relative;
+}
+
+/* Image Styles */
+.app__wrapper1_img img {
+  width: 100%;
+  max-width: 40.25rem;
+  height: auto;
+  margin-bottom: 2rem;
+  border-radius: 1.25rem;
+  box-shadow: -0.9375rem -1.25rem 1.25rem 0.6875rem rgba(81, 144, 241, 0.64);
+  position: relative;
+  top: -4.5rem; /* Ensure proper positioning */
+}
+
+/* ALL TEXTS (Centered) */
+.app__wrapper1_text {
+  text-align: center;
+  margin-top: -1.5rem!important; /*⬅️  MOVE UP IN BLOCK: "Useful Information" and "How to Shop Online" */
+}
+
+/* AnyList makes your shopping easy! */
+body .app__wrapper1_text p {
+  color: 	#AAAAAA;
+  width: 100%;
+}
+
+/* Title (Useful Information) */
+.app__anylist-title {
+  font-size: 2rem;
+  margin-top: -45rem;
+  margin-bottom: 1rem;
+  margin-left: 46rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+body .app__anylist .spoon__img {
+    width: 50px !important;
+    margin-top: -2.6rem!important;
+    margin-left: -1rem !important;
+}
+
+.p__opensans6 {
+  font-family: var(--font-base);
+  color: var(--color-white);
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  line-height: 38px;
+  font-size: 21.1px !important;
+}
+
+/* Spoon Icon */
+body .app__anylist-title img {
+  width: 5rem;
+  height: auto;
+  margin-top: -1rem !important;
+  box-shadow: none;
+}
+
+/* How to Shop Online */
+.Anylist_headtext__cormorant {
+  font-family: var(--font-base);
+  color: var(--color-golden);
+  font-size: 55px;
+  line-height: 83.2px;
+  letter-spacing: 0.04em;
+  text-transform: capitalize;
+  margin-top: 0rem;
+}
+
+/* Text content under "How to Shop Online" */
+.app__anylist-content {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin-left: 88rem;
+  margin-top: -3.1rem;
+  margin-bottom: 1px;
+  line-height: 1.5; /* ⬅️ Adjust this value for more space between lines */
+}
+
+/*  ''  */
+.app__anylist-content_quote {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  padding-left: 2rem;
+}
+/*  ''  */
+.app__anylist-content_quote img {
+  position: absolute;
+  top: -0.725rem;
+  left: 2.5rem;
+  width: 1.6625rem;
+  height: 1.5625rem;
+  opacity: 0.8;
+}
+
+/* NOTE Content */
+.custom-list-container {
+  margin-left: 1.25rem;
+  margin-top: -0.625rem; /*⬅️ Set the space between the title and its content below */
+}
+/* Paragraph Style that goes with "NOTE" */
+.p__opensans_anylist {
+  font-family: var(--font-base);
+  color: var(--color-white);
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  line-height: 28px;
+  font-size: 20px;
+  margin-left: 0;
+  line-height: 1.5; /* ⬅️ Adjust this value for more space between lines */
+}
+
+/* Book Now  */
+.book-now-container {
+  text-align: center;
+  margin-top: -1.5945rem;
+  margin-bottom: -1.2rem;
+  margin-right: 7.6rem;
+}
+.book-now-button {
+  background-color: darkred;
+  color: white;
+  padding: 0.75rem 1.6rem;
+  border: none;
+  border-radius: 0.3125rem;
+  // cursor: pointer;
+}
+.book-now-button:hover {
+  background-color: darkred;
+}
+
+/* "Your Shopper Phil" (Move everything as a block)*/
+.app__chef-sign {
+  text-align: center;
+  margin-top: -0.8rem;
+  margin-left: 25.375rem;
+}
+
+/* Driver Operator & Signature */
+.app__chef-sign p {
+  margin: 0.88rem -7rem;
+}
+
+/* Your Shopper Phil  */
+.app__chef-sign p:first-child {
+  margin-left: 15rem;
+  font-family: var(--font-base);
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 41.6px;
+  letter-spacing: 0.04em;
+  text-transform: capitalize;
+  color: var(--color-golden);
+}
+
+/* Driver Operator! */
+.app__chef-sign .p__opensans {
+  font-size: 1.4rem;
+  margin-left: 20rem;
+  margin-top: -0.8rem;
+}
+
+/* 'Phil G' Signature */
+.app__chef-sign img {
+  margin-left: 21.5rem;
+  width: 110px;
+  margin-top: -1.2rem;
+} /* ⬅️HERE we CLOSE and leave the Desktop mode */
+
+@media screen and (min-width: 1025px) {
+/* AnyList makes your shopping easy! */
+.app__wrapper1_text p {
+  font-family: var(--font-base);
+  font-size: 1.585rem;
+  color: #fff;
+  max-width: 37.5rem;
+  margin: -6.7rem -9.9rem;
+  line-height: 1.6;
+  width: 100%;
+}
+}
+
+@media screen and (min-width: 200px) and (max-width: 1024px) {
+/* AnyList makes your shopping easy! */
+.app__wrapper1_text p {
+  font-family: var(--font-base);
+  font-size: 1.585rem;
+  color: #fff;
+  max-width: 37.5rem;
+  margin: -6.7rem -9.9rem;
+  line-height: 1.6;
+  width: 100%;
+}
+.app__wrapper1_img img {
+    width: 100%!important;
+    max-width: 320px;
+    height: auto;
+    margin-bottom: 1.5rem;
+    border-radius: 1.25rem;
+    box-shadow: -10px -20px 20px 11px rgba(81, 144, 241, 0.64);
+    position: relative;
+    top: 2rem;
+    margin-top: -13rem;
+  }
+}
+
+
+
+
+/* 🟢//////////🟢 Here starting the MEDIA SCREENS 🟢//////////🟢 */
+/* ===========================================================
+   📱      MOBILE SPECIFIC (Max-width: 480px)      📱
+   =========================================================== */
+@media screen and (min-width: 320px) and (max-width: 480px) {
+
+  body .app__anylist {
+      margin-top: -3.09rem !important; /*⚪It's the thickness TOP LINE that separates each section*/
+      padding-top: 36.5rem !important; 
+      padding-bottom: 3rem !important; 
+      margin-bottom: 0.1rem !important; /*⚪It's the thickness BOTTTOM LINE that separates each section*/
+      min-height: auto;
+
+       /* 🔥 Add these two lines for separation borders */
+      // border-top: 1px solid var(--color-golden);
+      border-bottom: 1px solid var(--color-golden);
+    }
+
+  /* ⬇️ Text Block: Add spacing on mobile */
+  .app__wrapper1_text {
+    margin-top: 18.50rem;
+    padding: 0 1rem;
+  }
+
+  /* ⬇️ T/* Title (Useful Information) */
+  .app__anylist-title {
+    font-size: 1.5rem;
+    margin-top: -20.5rem;  /* Pull up title */
+    margin-bottom: 1rem;
+    margin-left: 0;  /* Center title */
+    text-align: center;
+  }
+
+   /* ⬇️ Top "Useful Information" paragraph */
+  .p__opensans1 {
+    font-size: 18px !important;
+    line-height: 1.4;
+  }
+
+  /* ⬇️ Spoon Icon under Title */
+  .app__anylist-title img {
+    width: 3rem;
+    margin-top: -1rem !important;  /* Adjust spoon placement */
+  }
+
+  body .app__anylist .spoon__img {
+    width: 50px !important;
+    margin-top: -0.6rem!important;
+    margin-left: -1rem !important;
+}
+
+  .app__wrapper1_img {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    text-align: center;
+    margin: -3.6rem auto;
+    padding-top: -10rem;
+  }
+
+  /* Image Styles */
+.app__wrapper1_img img {
+  width: 100%;
+  max-width: 40.25rem;
+  height: auto;
+  margin-bottom: 2rem;
+  border-radius: 1.25rem;
+  box-shadow: -2rem -1rem 2rem 1rem rgba(81, 144, 241, 0.64);
+  position: relative;
+  top: -3.65rem; /* Ensure proper positioning */
+}
+
+/* AnyList makes your shopping easy! */
+body .app__wrapper1_text p {
+  font-family: var(--font-base);
+  // font-size: 1.385rem;
+  font-weight: 400;
+  color: 	#AAAAAA;
+  max-width: 35.5rem!important;
+  margin: -5rem 0rem;
+  // line-height: 1.6;
+  width: 100%;
+  letter-spacing: 0.04em;              /* em is already relative, no change needed */
+  line-height: 1.75rem;                /* 28px ÷ 16 = 1.75rem */
+  font-size: 1.325rem;                 /* 26px ÷ 16 = 1.625rem */
+}
+
+  /* ⬇️ Heading "How to Shop Online" */
+  .Anylist_headtext__cormorant {
+    font-size: 7.8vw;
+    line-height: 2.5rem;
+    margin-top: 21rem;
+    margin-bottom: 1rem;
+  }
+
+/* ⬇️ FIX: Content block now allows full-width children */
+.app__anylist-content {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch; /* Child spans full width */
+  width: 100vw;         /* Use full viewport width */
+  max-width: 75vw; /* ⬅️ Reduce horizontal stretch slightly */
+  margin: 0 ;  /* ⬅️ Center the content block */
+  padding: 0;           /* Remove side padding */
+  box-sizing: border-box;
+}
+
+/* Expand .custom-list to use max horizontal space */
+body .p__opensans.custom-list {
+  width: 100%;
+  max-width: 75vw;
+  margin-top: -0.2rem!important; /* ⬅️ Adjust value to move up */
+  margin-left: 0.5rem!important;   /* ⬅️ Shift block slightly to the left */
+  padding-left: 0;      /* Optional: remove any left padding */
+  padding-right: 0;
+
+  font-family: var(--font-base);
+  color: var(--color-white);
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  line-height: 28px;
+  text-align: left;
+  box-sizing: border-box;
+  font-size: 21.1px !important;
+}
+
+  /* ⬇️ Quote container spacing */
+  .app__anylist-content_quote {
+    padding-left: 0;  /* Remove left padding */
+    text-align: center;  /* ✅ Center quote text */
+    margin: 0 auto;  /* ✅ Center block if it's inline-block or has width */
+  }
+
+  /* ⬇️ Quote ( " ) icon positioning */
+  .app__anylist-content_quote img {
+    width: 23px; /* 🔽 Reduce the image size */
+  height: auto;  /* Optional: explicitly set height */
+    top: -0.8rem;
+    left: -0.1rem;  /* Centering in container with text-align: center */
+    display: block;
+    margin: 0 auto;  /* ✅ Center image horizontally */
+  }
+
+  /* ⬇️ NOTE list block */
+  body .custom-list-container {
+    margin-left: -1rem;
+    text-align: center;  /* ✅ Center list text */
+    margin-left: 0rem;
+  }
+
+  /* ⬇️ Book Now button wrapper */
+  .book-now-container {
+    margin-top: 3.7rem;
+    margin-bottom: -0.8rem;
+    margin-right: -1.63rem;
+    text-align: center;  /* ✅ Center the button */
+  }
+
+  /* ⬇️ Book Now button styles */
+  .book-now-button {
+    font-size: 1rem;
+    padding: 0.6rem 1.4rem;
+    display: inline-block;  /* ✅ Needed for text-align: center to work */
+  }
+ 
+//    /* ⬇️ Paragraph inside NOTE 2 - Paragraph Style that goes with NOTE 2 */
+// body .p__opensans_anylist {
+//   font-family: var(--font-base);
+//   color: var(--color-white);
+//    font-size: 18px;
+//   font-weight: 400;
+//   letter-spacing: 0.04em;
+//   margin-top: 100px!important;
+//   margin-left: 0;
+//   line-height: 1.6; /* ⬅️ Adjust this value for more space between lines */
+//   text-align: center;  /* ✅ Ensure paragraph text is centered */
+// }
+
+  /* ⬇️ "Your Shopper Phil" Block Positioning */
+  .app__chef-sign {
+    margin-left: 0;
+    margin-top: 7rem;
+    text-align: center;  /* ✅ Center text and image */
+  }
+
+  /* ⬇️ Driver Operator & Signature container */
+  .app__chef-sign p {
+    margin: 0.4rem 0;
+  }
+
+  /* ⬇️ "Your Shopper Phil" text */
+  .app__chef-sign p:first-child {
+    margin-left: 0;
+    font-size: 1.35rem;
+    line-height: 1.8rem;
+    text-align: center;
+  }
+
+  /* ⬇️ Driver Operator title */
+  .app__chef-sign .p__opensans {
+    font-size: 1rem;
+    margin-left: 0!important;
+    text-align: center;
+  }
+
+  /* ⬇️ Signature image */
+  .app__chef-sign img {
+    margin-top: 5rem!important;
+    margin-left: 0;
+    width: 80px;
+    margin-top: 0rem;
+    display: block;
+    margin-right: auto;
+    margin-left: auto;  /* ✅ Fully centered image */
+  }
+}
+ 

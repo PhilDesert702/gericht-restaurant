@@ -1,0 +1,51 @@
+/* src/components/CenteredImage/CenteredImage.scss */
+
+.centered-image__container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  margin-top: -6rem;
+  padding: 0;
+  position: relative;
+  z-index: 2;
+}
+
+.centered-image__img {
+  max-width: 70%;
+  max-height: 300px;
+  display: block;
+  margin: 0 auto;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* Optional global class to control spacing below the image */
+.text-content {
+  margin-top: 6rem; // Adjust for desktop
+}
+
+/* ✅ MEDIA QUERIES */
+@media (min-width: 375px) and (max-width: 667px) {
+  .text-content {
+    margin-top: 2rem; // Move text up for mobile
+  }
+}
+
+@media (min-width: 390px) and (max-width: 844px) {
+  .text-content {
+    margin-top: 2.5rem; // Slightly different mobile
+  }
+}
+
+@media (min-width: 414px) and (max-width: 896px) {
+  .text-content {
+    margin-top: 3rem; // Adjust for iPhone XR/XS Max
+  }
+}
+
+
+
+
+
+

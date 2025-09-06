@@ -1,0 +1,9 @@
+@import './variables';
+
+@forward './colors';
+@forward './variables'; // ← this must come BEFORE globals
+@forward './mixins';
+@forward './breakpoints';
+@forward './globals';   // ← this comes after variables
+
+ $primary-font: 'Arial', sans-serif;

@@ -1,0 +1,204 @@
+/* 💻 Global layout style - (min-width: 1025px) 💻 */
+
+html,
+body {
+  // overflow-x: hidden; /* Prevent horizontal scrolling */
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+/*This Set over ALL SECTIONS from our web-site */
+.section__padding {
+  /* padding refers to the space between the content of an element and its border */
+  padding: 12rem 14rem; /*  13rem define l'espace-hauteur entre les pages */
+  /*   13rem define l'espace-largeur entre les elements */
+}
+
+.flex__center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.app__wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* Espace-Hauteur entre la nav-bar et le texte intro  */
+  min-height: 30vh;
+}
+
+.app__wrapper_info {
+  margin: -4rem 0; /* Set la hauteur du texte */
+  flex: 1;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-direction: column;
+}
+
+.app__wrapper_img {
+  justify-content: center !important;
+  margin-left: 0 !important;
+  margin-top: 0 !important;
+}
+
+.app__wrapper_img img {
+  max-width: 80%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+.custom__button {
+  /* Button Explore the Store */
+  background-color: var(--color-crimson);
+  color: var(--color-black);
+  font-family: var(--font-base);
+  font-weight: 700;
+  font-weight: bold;
+  letter-spacing: 0.04em;
+  line-height: 28px;
+  font-size: 18px;
+  padding: 0.5rem 1.5rem;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  margin-top: 1rem;
+  margin-bottom: 6rem;
+}
+
+.p__cormorant {
+  font-family: var(--font-base);
+  color: var(--color-white);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  font-feature-settings: "tnum" on, "lnum" on;
+  line-height: 29.9px;
+  font-size: 26px;
+}
+
+.p__opensans {
+  font-family: var(--font-base);
+  color: var(--color-white);
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  line-height: 28px;
+  font-size:21.1px!important;
+  //  margin-bottom: -30px !important;  
+  line-height: 1.5; /* ⬅️ Adjust this value for more space between lines */
+}
+
+.p__opensans6 {
+  font-family: var(--font-base);
+  color: var(--color-white);
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  line-height: 28px;
+  font-size:21.1px;
+}
+
+/* 💻 layout (min-width: 1025px)💻  */
+@media screen and (min-width: 1025px) {
+
+/* Manage font-size Desktop titles: Topshelf Cellar's Special / My Services & My History / Subscribe To Our Newsletter */
+.headtext__cormorant {
+  font-family: var(--font-base);
+  color: var(--color-golden);
+  font-size: 45px;
+  line-height: 83.2px;
+  letter-spacing: 0.04em;
+  text-transform: capitalize;
+}
+}
+
+.spoon__img {
+  width: 75px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media screen and (min-width: 2000px) {
+  .custom__button,
+  .p__cormorant {
+    font-size: 37px;
+    line-height: 67px;
+  }
+
+  .p__opensans {
+    font-size: 30px;
+    line-height: 50px;
+  }
+  
+  .headtext__cormorant {
+    font-size: 150px;
+    line-height: 210px;
+  }
+
+  /* .spoon__img {
+    width: 70px;
+  } */
+}
+
+
+@media screen and (max-width: 1150px) {
+  .app__wrapper {
+    flex-direction: column;
+  }
+
+  .app__wrapper_img {
+    margin: 5rem 0 0 0;
+  }
+
+  .app__wrapper_img-reverse {
+    margin: 0 0 5rem 0;
+  }
+
+  .app__wrapper_img img {
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 850px) {
+  .section__padding {
+    padding: 4rem;
+  }
+}
+
+
+/* 🟢//////////🟢 Here starting the MEDIA SMALL SCREENS 🟢//////////🟢 */
+/* ===========================================================
+   📱      MOBILE SPECIFIC (Max-width: 480px)     📱
+   =========================================================== */
+@media screen and (min-width: 320px) and (max-width: 480px) {
+
+  body .headtext__cormorant {
+  font-family: var(--font-base);
+  color: var(--color-golden);
+  font-size: 1.780rem!important; // <-- reduce
+  line-height: 60px;          // <-- optionally reduce line height
+  letter-spacing: 0.04em;
+  text-transform: capitalize;
+  margin-bottom: -6px;
+}
+
+
+.headtext__cormorant2 {
+  font-family: var(--font-base);
+  color: var(--color-golden);
+  font-size: 45px;
+  line-height: 83.2px;
+  letter-spacing: 0.04em;
+  text-transform: capitalize;
+}
+}
+
+
+
+
+
